@@ -1,0 +1,4152 @@
+[
+  {
+    "question": "Inson DNK hujayra yadrosida taxminan nechta juft nukleotiddan tashkil topgan?",
+    "options": [
+      "3 mln",
+      "300 mln",
+      "3 mlrd",
+      "30 mlrd"
+    ],
+    "answer": "3 mlrd"
+  },
+  {
+    "question": "Biotexnologiyada PCR (polimeraza zanjir reaksiyasi) qanday vazifani bajaradi?",
+    "options": [
+      "DNKni parchalaydi",
+      "DNKni ko‘paytiradi",
+      "RNKni sintez qiladi",
+      "Oqsilni ko‘paytiradi"
+    ],
+    "answer": "DNKni ko‘paytiradi"
+  },
+  {
+    "question": "DNK replikatsiyasi davomida “leading strand” va “lagging strand” o‘rtasidagi asosiy farq nimada?",
+    "options": [
+      "Leading strand ketma-ket sintezlanadi, lagging strand esa Okazaki fragmentlari orqali",
+      "Leading strand RNK polimeraza yordamida, lagging strand DNK polimeraza yordamida sintezlanadi",
+      "Leading strand intronlardan, lagging strand ekzonlardan tashkil topgan",
+      "Leading strand faqat RNK, lagging strand esa DNK bo‘ladi"
+    ],
+    "answer": "Leading strand ketma-ket sintezlanadi, lagging strand esa Okazaki fragmentlari orqali"
+  },
+  {
+    "question": "Bir genetik krossingover natijasida 10% rekombinant chastota kuzatildi. Bu ikki gen o‘rtasidagi masofa taxminan nechaga teng?",
+    "options": [
+      "1 sentimorgan",
+      "5 sentimorgan",
+      "10 sentimorgan",
+      "20 sentimorgan"
+    ],
+    "answer": "10 sentimorgan"
+  },
+  {
+    "question": "DNKning asosiy tuzilishida purin va pirimidin asoslari qanday qoida bo‘yicha juftlashadi?",
+    "options": [
+      "A–G, T–C",
+      "A–T, G–C",
+      "A–U, G–C",
+      "A–C, G–T"
+    ],
+    "answer": "A–T, G–C"
+  },
+  {
+    "question": "Meiozning qaysi bosqichida homolog xromosomalar ayriladi?",
+    "options": [
+      "Profaza I",
+      "Anafaza I",
+      "Metafaza II",
+      "Anafaza II"
+    ],
+    "answer": "Anafaza I"
+  },
+  {
+    "question": "Quyidagi fermentlardan qaysi biri DNK replikatsiyasida primer sintezida ishtirok etadi?",
+    "options": [
+      "Helikaza",
+      "Primaza",
+      "Ligaza",
+      "Topoizomeraza"
+    ],
+    "answer": "Primaza"
+  },
+  {
+    "question": "Mendelning birinchi qonuni qanday nomlanadi?",
+    "options": [
+      "Dominantlik qonuni",
+      "Segregatsiya qonuni",
+      "Mustaqil ajralish qonuni",
+      "Mutatsiya qonuni"
+    ],
+    "answer": "Segregatsiya qonuni"
+  },
+  {
+    "question": "Mitozda hujayraning sitoplazmasi qaysi fazada bo‘linadi?",
+    "options": [
+      "Profaza",
+      "Metafaza",
+      "Anafaza",
+      "Telofaza"
+    ],
+    "answer": "Telofaza"
+  },
+  {
+    "question": "Fotosintezda yorug‘lik bosqichida qanday jarayon yuz beradi?",
+    "options": [
+      "ATP va NADPH sintezi",
+      "Glyukoza parchalanishi",
+      "Kraxmal sintezi",
+      "Naqshlanish (patterning)"
+    ],
+    "answer": "ATP va NADPH sintezi"
+  },
+  {
+    "question": "Odam qonidagi gemoglobinning asosiy vazifasi nimadan iborat?",
+    "options": [
+      "Gormon tashish",
+      "Oqsil sintezi",
+      "Kislorod va karbonat angidrid tashish",
+      "Antitelolar ishlab chiqarish"
+    ],
+    "answer": "Kislorod va karbonat angidrid tashish"
+  },
+  {
+    "question": "O‘simliklarning ildiz tukchalari asosan qanday vazifani bajaradi?",
+    "options": [
+      "Transpiratsiyani oshiradi",
+      "Suv va mineral moddalarni shimadi",
+      "Fotosintez jarayonini bajaradi",
+      "Changlanishni ta’minlaydi"
+    ],
+    "answer": "Suv va mineral moddalarni shimadi"
+  },
+  {
+    "question": "DNK replikatsiyasida “proofreading” vazifasini qaysi ferment bajaradi?",
+    "options": [
+      "DNK polimeraza",
+      "RNK polimeraza",
+      "Ligaza",
+      "Primaza"
+    ],
+    "answer": "DNK polimeraza"
+  },
+  {
+    "question": "Inson organizmida T-limfotsitlar asosan qayerda yetiladi?",
+    "options": [
+      "Suyak iligi",
+      "Timus (qizilo‘ngach bezi)",
+      "Talqon",
+      "Jigar"
+    ],
+    "answer": "Timus (qizilo‘ngach bezi)"
+  },
+  {
+    "question": "O‘simlik bargidagi kutikula qaysi vazifani bajaradi?",
+    "options": [
+      "Fotosintez",
+      "Suv bug‘lanishini kamaytirish",
+      "Transpiratsiyani kuchaytirish",
+      "Mineral moddalarni shimish"
+    ],
+    "answer": "Suv bug‘lanishini kamaytirish"
+  },
+  {
+    "question": "Neyronlarda impuls qaysi mexanizm orqali tarqaladi?",
+    "options": [
+      "Ionlarning passiv diffuziyasi",
+      "Natriy va kaliy ionlarining membrana orqali aktiv transporti",
+      "Gormonlar sekretsiyasi",
+      "Plazmoliz"
+    ],
+    "answer": "Natriy va kaliy ionlarining membrana orqali aktiv transporti"
+  },
+  {
+    "question": "Evolyutsion jarayonda bir turning qisqa muddatda ko‘p kichik turlarga bo‘linib ketishi qanday hodisa?",
+    "options": [
+      "Divergensiya",
+      "Konvergentsiya",
+      "Paralellizm",
+      "Mutatsiya"
+    ],
+    "answer": "Divergensiya"
+  },
+  {
+    "question": "Qaysi hujayra organoidi o‘zining DNK va ribosomalariga ega?",
+    "options": [
+      "Ribosoma",
+      "Mitoxondriya",
+      "Endoplazmatik to‘r",
+      "Lizosoma"
+    ],
+    "answer": "Mitoxondriya"
+  },
+  {
+    "question": "Qonning ivish jarayonida fibrin qaysi moddaning ta’sirida hosil bo‘ladi?",
+    "options": [
+      "Protrombin",
+      "Trombin",
+      "Fibrinogen",
+      "Plazmin"
+    ],
+    "answer": "Trombin"
+  },
+  {
+    "question": "Odam yuragining qaysi bo‘limida kislorodga boy qon bo‘ladi?",
+    "options": [
+      "O‘ng bo‘lmacha",
+      "O‘ng qorinchasi",
+      "Chap bo‘lmacha",
+      "Yuqori kovak vena"
+    ],
+    "answer": "Chap bo‘lmacha"
+  },
+  {
+    "question": "Biotexnologiyada genlarni tashuvchi vektor sifatida asosan qaysi struktura qo‘llaniladi?",
+    "options": [
+      "Mitoxondriya DNKsi",
+      "Plazmid",
+      "Ribosoma",
+      "Lizosoma"
+    ],
+    "answer": "Plazmid"
+  },
+  {
+    "question": "Qonning qaysi hujayralari immun tizimda fagotsitoz qiladi?",
+    "options": [
+      "Eritrotsitlar",
+      "Monotsitlar va neytrofillar",
+      "T-limfotsitlar",
+      "Trombositlar"
+    ],
+    "answer": "Monotsitlar va neytrofillar"
+  },
+  {
+    "question": "Qaysi o‘simliklar barglari ignasimon shaklga ega bo‘lib, qishda ham yashil qoladi?",
+    "options": [
+      "Gulli o‘simliklar",
+      "Qirqquloqlar",
+      "Iglilar (archasimonlar)",
+      "Qovoqdoshlar"
+    ],
+    "answer": "Iglilar (archasimonlar)"
+  },
+  {
+    "question": "Insonda gemopoez (qon hujayralarini hosil bo‘lishi) qayerda sodir bo‘ladi?",
+    "options": [
+      "Qon plazmasida",
+      "Suyak iligida",
+      "Talqda",
+      "Jigar hujayralarida"
+    ],
+    "answer": "Suyak iligida"
+  },
+  {
+    "question": "Evolyutsiyada turli turlar o‘xshash sharoitda yashab, o‘xshash belgilarga ega bo‘lib qolishi qanday hodisa?",
+    "options": [
+      "Divergensiya",
+      "Konvergentsiya",
+      "Paralellizm",
+      "Rekombinatsiya"
+    ],
+    "answer": "Konvergentsiya"
+  },
+  {
+    "question": "Hayvonlarning qaysi guruhida nerv halqasi va nerv naychasi mavjud?",
+    "options": [
+      "Molluskalar",
+      "Annelyidlar (halqali chuvalchanglar)",
+      "Protozoa",
+      "Spondillilar"
+    ],
+    "answer": "Annelyidlar (halqali chuvalchanglar)"
+  },
+  {
+    "question": "O‘simliklarda kraxmal asosan qaysi organlarda zaxira qilinadi?",
+    "options": [
+      "Bargda",
+      "Ildiz va urug‘da",
+      "Gulda",
+      "Ksilemada"
+    ],
+    "answer": "Ildiz va urug‘da"
+  },
+  {
+    "question": "Qaysi hujayra organoidi “hujayra elektr stansiyasi” deb ataladi?",
+    "options": [
+      "Mitoxondriya",
+      "Ribosoma",
+      "Endoplazmatik to‘r",
+      "Golji apparati"
+    ],
+    "answer": "Mitoxondriya"
+  },
+  {
+    "question": "Yerda birinchi hayot shakllari qanday muhitda paydo bo‘lgan deb hisoblanadi?",
+    "options": [
+      "Quruqlikda",
+      "Suvda (okeanlarda)",
+      "Atmosferada",
+      "Muzliklarda"
+    ],
+    "answer": "Suvda (okeanlarda)"
+  },
+  {
+    "question": "Gen injiniringida CRISPR-Cas9 tizimining asosiy vazifasi nima?",
+    "options": [
+      "DNKni nusxalash",
+      "DNKni maqsadli kesish va o‘zgartirish",
+      "RNKni tarjima qilish",
+      "Proteinlarni parchalanishi"
+    ],
+    "answer": "DNKni maqsadli kesish va o‘zgartirish"
+  },
+  {
+    "question": "DNK replikatsiyasida Okazaki fragmentlari qaysi ferment yordamida birlashtiriladi?",
+    "options": [
+      "DNA polimeraza I",
+      "DNA ligaza",
+      "Helikaza",
+      "Primaza"
+    ],
+    "answer": "DNA ligaza"
+  },
+  {
+    "question": "Xloroplastdagi stroma lamellalarining asosiy vazifasi nima?",
+    "options": [
+      "ATP sintezi",
+      "NADPH hosil bo‘lishi",
+      "Tilakoidlarni bog‘lash",
+      "CO₂ fiksatsiyasi"
+    ],
+    "answer": "Tilakoidlarni bog‘lash"
+  },
+  {
+    "question": "Mendelning 2-qonuni (mustaqil kombinatsiya) qaysi jarayon tufayli amalga oshadi?",
+    "options": [
+      "Krossing-over",
+      "Meiozdagi xromosomalar mustaqil ajralishi",
+      "Mitozdagi xromosoma segregatsiyasi",
+      "Mutatsiya"
+    ],
+    "answer": "Meiozdagi xromosomalar mustaqil ajralishi"
+  },
+  {
+    "question": "Hayvon hujayrasida lizosoma rupturasi yuz bersa, hujayrada qanday hodisa sodir bo‘ladi?",
+    "options": [
+      "Mitoxondriya soni ko‘payadi",
+      "Apoptoz (o‘z-o‘zidan halokat)",
+      "Sitokinez buziladi",
+      "DNK replikatsiyasi tezlashadi"
+    ],
+    "answer": "Apoptoz (o‘z-o‘zidan halokat)"
+  },
+  {
+    "question": "O‘simliklarda fotoliz reaksiyasi qayerda sodir bo‘ladi?",
+    "options": [
+      "Tilakoid membranasida",
+      "Stromada",
+      "Mitoxondriyada",
+      "Plastoglobulalarda"
+    ],
+    "answer": "Tilakoid membranasida"
+  },
+  {
+    "question": "Inson qonining pH darajasi doimiy saqlanishida qaysi bufer tizim asosiy hisoblanadi?",
+    "options": [
+      "Fosfat buferi",
+      "Gemoglobin buferi",
+      "Karbonat buferi",
+      "Oqsil buferi"
+    ],
+    "answer": "Karbonat buferi"
+  },
+  {
+    "question": "Frameshift mutatsiya qaysi natijaga olib keladi?",
+    "options": [
+      "Kodonlar joylashuvi siljiydi",
+      "Nukleotid almashtiriladi",
+      "Tripletlar soni o‘zgarmaydi",
+      "Introndan ekzon hosil bo‘ladi"
+    ],
+    "answer": "Kodonlar joylashuvi siljiydi"
+  },
+  {
+    "question": "Qaysi hujayra organoidi endogen oqsillarni glikozillashda ishtirok etadi?",
+    "options": [
+      "Mitoxondriya",
+      "Golji apparati",
+      "Ribosoma",
+      "Lizosoma"
+    ],
+    "answer": "Golji apparati"
+  },
+  {
+    "question": "Apoptoz va nekrozning farqi nimada?",
+    "options": [
+      "Ikkalasi ham energiyaga bog‘liq",
+      "Apoptoz tartibli jarayon , nekroz esa patologik halokat",
+      "Ikkalasi ham yallig‘lanish keltirib chiqaradi",
+      "Apoptoz DNKni parchalamaydi"
+    ],
+    "answer": "Apoptoz tartibli jarayon , nekroz esa patologik halokat"
+  },
+  {
+    "question": "Atmosferadagi azotni fiksatsiya qiluvchi bakteriyalar qaysi simbiozda yashaydi?",
+    "options": [
+      "Mykorriza",
+      "Rizobium va dukkakli o‘simlik ildizi",
+      "Cianobakteriya va suv o‘tlari",
+      "Xlamidomonada"
+    ],
+    "answer": "Rizobium va dukkakli o‘simlik ildizi"
+  },
+  {
+    "question": "DNK replikatsiyasi qanday xususiyatga ega?",
+    "options": [
+      "Konservativ",
+      "Semikonservativ",
+      "Dispersiv",
+      "Mutatsion"
+    ],
+    "answer": "Semikonservativ"
+  },
+  {
+    "question": "Qaysi organizmlar metanogenez jarayonini amalga oshiradi?",
+    "options": [
+      "Bakteriyalar",
+      "Arxeyalar",
+      "Zamburug‘lar",
+      "Algalar"
+    ],
+    "answer": "Arxeyalar"
+  },
+  {
+    "question": "Qaysi tuzilmalar mikrotubuladan tashkil topgan?",
+    "options": [
+      "Ribosoma",
+      "Sentriol",
+      "Mitoxondriya",
+      "Nukleolus"
+    ],
+    "answer": "Sentriol"
+  },
+  {
+    "question": "C₄ fotosintezda asosiy CO₂ fiksatsiya qiluvchi ferment qaysi?",
+    "options": [
+      "Rubisko",
+      "PEP-karboksilaza",
+      "Malat dehidrogenaza",
+      "ATP-sintaza"
+    ],
+    "answer": "PEP-karboksilaza"
+  },
+  {
+    "question": "Inson yurak-qon tizimida eng yuqori bosim qaysi tomirlarda kuzatiladi?",
+    "options": [
+      "Aorta",
+      "Venalarda",
+      "Kapillyarlarda",
+      "O‘pka arteriyasida"
+    ],
+    "answer": "Aorta"
+  },
+  {
+    "question": "Sitoxromlar qayerda joylashgan?",
+    "options": [
+      "Mitoxondriya matriksida",
+      "Ichki membranada",
+      "Sitoplazmada",
+      "Lizosomada"
+    ],
+    "answer": "Ichki membranada"
+  },
+  {
+    "question": "Darvin evolyutsion nazariyasida tabiiy tanlanishning asosiy omili nima?",
+    "options": [
+      "Mutatsiya",
+      "Moslashuvchanlik va yashash uchun kurash",
+      "Gen oqimi",
+      "Rekombinatsiya"
+    ],
+    "answer": "Moslashuvchanlik va yashash uchun kurash"
+  },
+  {
+    "question": "Inson gemofiliyasi qanday yo‘l bilan irsiylanadi?",
+    "options": [
+      "Autosoma-dominant",
+      "Autosoma-retsessiv",
+      "X-xromosomaga bog‘liq retsessiv",
+      "Y-xromosomaga bog‘liq"
+    ],
+    "answer": "X-xromosomaga bog‘liq retsessiv"
+  },
+  {
+    "question": "DNKdagi kodonlar qaysi RNK orqali oqsil sinteziga tarjima qilinadi?",
+    "options": [
+      "tRNK",
+      "rRNK",
+      "mRNK",
+      "snRNK"
+    ],
+    "answer": "mRNK"
+  },
+  {
+    "question": "Inson asab hujayralarida miyelin qavati qaysi hujayralar yordamida hosil bo‘ladi?",
+    "options": [
+      "Schwann hujayralari",
+      "Oligodendrositlar",
+      "Mikroglia",
+      "Astrositlar"
+    ],
+    "answer": "Schwann hujayralari"
+  },
+  {
+    "question": "Quyidagi qaysi jarayon meioz I ga xos?",
+    "options": [
+      "Krossing-over",
+      "Xromatidlardan ajralish",
+      "DNK replikatsiyasi",
+      "Sitokinez"
+    ],
+    "answer": "Krossing-over"
+  },
+  {
+    "question": "Qaysi ferment RNK primerini DNKga almashtiradi?",
+    "options": [
+      "DNA ligaza",
+      "DNA polimeraza I",
+      "Helikaza",
+      "Primaza"
+    ],
+    "answer": "DNA polimeraza I"
+  },
+  {
+    "question": "Ekotizimdagi producentlar kimlar?",
+    "options": [
+      "Hayvonlar",
+      "Bakteriyalar va zamburug‘lar",
+      "Avtotroflar (o‘simliklar)",
+      "Konsumentlar"
+    ],
+    "answer": "Avtotroflar (o‘simliklar)"
+  },
+  {
+    "question": "Xloroplast DNKsi qanday bo‘ladi?",
+    "options": [
+      "Halqasimon",
+      "Chiziqsimon",
+      "Super spiral bo‘lmagan",
+      "Histoonga bog‘langan"
+    ],
+    "answer": "Halqasimon"
+  },
+  {
+    "question": "Fotosintezda qarama-qarshi oqim printsipi qayerda kuzatiladi?",
+    "options": [
+      "Fotosistema I",
+      "Fotosistema II",
+      "Elektron tashuvchilar zanjiri",
+      "Tilakoid stromasi"
+    ],
+    "answer": "Elektron tashuvchilar zanjiri"
+  },
+  {
+    "question": "Qon guruhlarini aniqlovchi AB0 sistemasida antijenlar qayerda joylashgan?",
+    "options": [
+      "Eritrotsit membranasida",
+      "Plazmada",
+      "Leykotsitlarda",
+      "Trombotsitlarda"
+    ],
+    "answer": "Eritrotsit membranasida"
+  },
+  {
+    "question": "Hujayrada Na⁺/K⁺ nasosi qanday ishlaydi?",
+    "options": [
+      "Na⁺ hujayraga kiradi, K⁺ chiqadi",
+      "Na⁺ tashqariga chiqariladi, K⁺ ichkariga kiritiladi",
+      "Ikkalasi ham tashqariga chiqariladi",
+      "Ikkalasi ham ichkariga kiradi"
+    ],
+    "answer": "Na⁺ tashqariga chiqariladi, K⁺ ichkariga kiritiladi"
+  },
+  {
+    "question": "Evolyutsiya jarayonida gomolog organlar nimani bildiradi?",
+    "options": [
+      "Bir xil vazifali, kelib chiqishi turlicha",
+      "Bir xil kelib chiqishli, vazifasi turlicha",
+      "Mutatsion organlar",
+      "Analog organlar"
+    ],
+    "answer": "Bir xil kelib chiqishli, vazifasi turlicha"
+  },
+  {
+    "question": "Qaysi qon tomirlarida eng past bosim kuzatiladi?",
+    "options": [
+      "Arteriyalarda",
+      "Venalarda",
+      "Aortada",
+      "Kapillyarlarda"
+    ],
+    "answer": "Venalarda"
+  },
+  {
+    "question": "DNKni ikki spiral shaklida tavsiflagan olimlar kimlar?",
+    "options": [
+      "Mendel va Morgan",
+      "Watson va Crick",
+      "Darwin va Wallace",
+      "Pauling va Avery"
+    ],
+    "answer": "Watson va Crick"
+  },
+  {
+    "question": "Qaysi hujayralar immun tizimining xotira funksiyasini bajaradi?",
+    "options": [
+      "T-xelper",
+      "T-xotira va B-xotira limfotsitlari",
+      "NK-hujayralar",
+      "Fagotsitlar"
+    ],
+    "answer": "T-xotira va B-xotira limfotsitlari"
+  },
+  {
+    "question": "Odam yuragida sinus tuguni qayerda joylashgan?",
+    "options": [
+      "Qorincha devorida",
+      "O‘ng bo‘lmacha devorida",
+      "Chap bo‘lmacha devorida",
+      "Aorta klapanida"
+    ],
+    "answer": "O‘ng bo‘lmacha devorida"
+  },
+  {
+    "question": "Zigotada ploidlik darajasi qanday?",
+    "options": [
+      "Haploid",
+      "Diploid",
+      "Triploid",
+      "Poliploid"
+    ],
+    "answer": "Diploid"
+  },
+  {
+    "question": "Hujayrada oksidlovchi fosforlanish qayerda sodir bo‘ladi?",
+    "options": [
+      "Mitoxondriya ichki membranasida",
+      "Sitoplazmada",
+      "Xloroplastda",
+      "Endoplazmatik to‘rda"
+    ],
+    "answer": "Mitoxondriya ichki membranasida"
+  },
+  {
+    "question": "Qaysi hasharotlarda to‘liq metamorfoz kuzatiladi?",
+    "options": [
+      "Chumoli",
+      "O‘rgimchak",
+      "Chivin",
+      "Qanotli bit"
+    ],
+    "answer": "Chivin"
+  },
+  {
+    "question": "Inson nerv tizimida dopamin yetishmasligi qaysi kasallikka sabab bo‘ladi?",
+    "options": [
+      "Alzheimer",
+      "Parkinson",
+      "Skleroz",
+      "Epilepsiya"
+    ],
+    "answer": "Parkinson"
+  },
+  {
+    "question": "Qaysi RNK oqsil sintezida aminokislotalarni olib keladi?",
+    "options": [
+      "mRNK",
+      "tRNK",
+      "rRNK",
+      "snRNK"
+    ],
+    "answer": "tRNK"
+  },
+  {
+    "question": "Atmosferadagi kislorod asosan qaysi jarayon natijasida hosil bo‘ladi?",
+    "options": [
+      "O‘simliklarning nafas olishi",
+      "Fotosintez",
+      "Azot fiksatsiyasi",
+      "Denitrifikatsiya"
+    ],
+    "answer": "Fotosintez"
+  },
+  {
+    "question": "Qaysi jarayon xromosoma sonining ikki baravar kamayishiga olib keladi?",
+    "options": [
+      "Meioz",
+      "Mitoz",
+      "Sitokinez",
+      "Mutatsiya"
+    ],
+    "answer": "Meioz"
+  },
+  {
+    "question": "Odam buyragining asosiy funksional birligi nima?",
+    "options": [
+      "Nefron",
+      "Glomerula",
+      "Henle ilgagi",
+      "Kapsula"
+    ],
+    "answer": "Nefron"
+  },
+  {
+    "question": "Qaysi hayvonlarda malpigiyn naychalari orqali chiqarilish amalga oshadi?",
+    "options": [
+      "Umurtqalilar",
+      "Hasharotlar",
+      "Sudralib yuruvchilar",
+      "Mollyuskalar"
+    ],
+    "answer": "Hasharotlar"
+  },
+  {
+    "question": "DNKdagi promotor qismining vazifasi nima?",
+    "options": [
+      "Transkripsiyani boshlash",
+      "Transkripsiyani to‘xtatish",
+      "RNKni modifikatsiya qilish",
+      "tRNKni faol qilish"
+    ],
+    "answer": "Transkripsiyani boshlash"
+  },
+  {
+    "question": "Hayvonlarda gastrovascular kavita kimlarga xos?",
+    "options": [
+      "Suyaksizlar (gidra, meduza)",
+      "Sudralib yuruvchilar",
+      "Sutemizuvchilar",
+      "Qushlar"
+    ],
+    "answer": "Suyaksizlar (gidra, meduza)"
+  },
+  {
+    "question": "Qaysi qon hujayralari immunoglobulin ishlab chiqaradi?",
+    "options": [
+      "Leykotsitlar",
+      "Plazmatik hujayralar (B-limfotsit kelib chiqishi)",
+      "T-limfotsitlar",
+      "Eritrotsitlar"
+    ],
+    "answer": "Plazmatik hujayralar (B-limfotsit kelib chiqishi)"
+  },
+  {
+    "question": "Inson skeletida eng katta suyak qaysi?",
+    "options": [
+      "Son suyagi",
+      "Boldir suyagi",
+      "To‘piq suyagi",
+      "O‘mrov suyagi"
+    ],
+    "answer": "Son suyagi"
+  },
+  {
+    "question": "Plazmoliz jarayoni nima?",
+    "options": [
+      "Hujayraga suv kirishi",
+      "Hujayradan suv chiqishi",
+      "DNK parchalanishi",
+      "Mitoxondriya yadroga o‘tishi"
+    ],
+    "answer": "Hujayradan suv chiqishi"
+  },
+  {
+    "question": "Evolyutsiya jarayonida analog organlar qanday?",
+    "options": [
+      "Vazifasi bir xil , kelib chiqishi turlicha",
+      "Kelib chiqishi bir xil, vazifasi turli",
+      "Mutatsiyalashgan organlar",
+      "Yo‘qolib ketgan organlar"
+    ],
+    "answer": "Vazifasi bir xil , kelib chiqishi turlicha"
+  },
+  {
+    "question": "Nukleosoma tuzilmasida asosiy oqsil komponentlari qaysi?",
+    "options": [
+      "Histon H1, H3, H4, H5",
+      "Histon H2A, H2B, H3, H4",
+      "Faqat H1 va H5",
+      "Faqat H3 va H4"
+    ],
+    "answer": "Histon H2A, H2B, H3, H4"
+  },
+  {
+    "question": "Mendelning ikkinchi qonuni qaysi atama bilan izohlanadi?",
+    "options": [
+      "Dominantlik qonuni",
+      "Gametalar sofligi qonuni",
+      "Mustaqil ajralish qonuni",
+      "Segregatsiya qonuni"
+    ],
+    "answer": "Mustaqil ajralish qonuni"
+  },
+  {
+    "question": "Transkripsiya jarayonida RNK-polimeraza qaysi zanjir bo‘yicha RNKni sintez qiladi?",
+    "options": [
+      "Kodlovchi zanjir",
+      "Matrisa zanjir",
+      "Antisens zanjir",
+      "Har ikkala zanjir"
+    ],
+    "answer": "Matrisa zanjir"
+  },
+  {
+    "question": "Hujayrada energiya ishlab chiqarishda eng katta ATP miqdori qaysi jarayonda hosil bo‘ladi?",
+    "options": [
+      "Glikoliz",
+      "Krebs sikli",
+      "Oksidlovchi fosforlanish",
+      "Fermentativ dekarboksillanish"
+    ],
+    "answer": "Oksidlovchi fosforlanish"
+  },
+  {
+    "question": "Meioz I va Meioz II orasidagi asosiy farq nimada?",
+    "options": [
+      "Meioz I — reduksion, Meioz II — ekvatsion bo‘linish",
+      "Meioz I — ekvatsion, Meioz II — reduksion",
+      "Har ikkisi ham reduksion",
+      "Har ikkisi ham ekvatsion"
+    ],
+    "answer": "Meioz I — reduksion, Meioz II — ekvatsion bo‘linish"
+  },
+  {
+    "question": "Xloroplastning tilakoid membranalarida joylashgan pigmentlar asosiy vazifasi nima?",
+    "options": [
+      "ATP sintezini to‘g‘ridan-to‘g‘ri katalizlash",
+      "Yorug‘lik kvantlarini yutib, energiyani elektronlarga uzatish",
+      "Suvni oksidlab kislorod chiqarish",
+      "Proton gradientini hosil qilish"
+    ],
+    "answer": "Yorug‘lik kvantlarini yutib, energiyani elektronlarga uzatish"
+  },
+  {
+    "question": "Fotosintezning qorong‘i bosqichi qayerda sodir bo‘ladi?",
+    "options": [
+      "Tilakoid membranasida",
+      "Stroma",
+      "Mitoxondriya matriksida",
+      "Ribosomada"
+    ],
+    "answer": "Stroma"
+  },
+  {
+    "question": "Zamburug‘lar qaysi belgi orqali o‘simliklardan farqlanadi?",
+    "options": [
+      "Hujayra devori mavjudligi",
+      "Xlorofill yo‘qligi",
+      "Yadro membranasi mavjudligi",
+      "Vakuola mavjudligi"
+    ],
+    "answer": "Xlorofill yo‘qligi"
+  },
+  {
+    "question": "Yurak sikli davomida diastola bosqichida nima yuz beradi?",
+    "options": [
+      "Yurak bo‘lmachasi qisqaradi",
+      "Qon qorinchalardan arteriyalarga chiqariladi",
+      "Qon bo‘lmachalardan qorinchalarga oqib o‘tadi",
+      "Aorta va o‘pka arteriyasi klapanlari ochiladi"
+    ],
+    "answer": "Qon bo‘lmachalardan qorinchalarga oqib o‘tadi"
+  },
+  {
+    "question": "Qon plazmasida eng ko‘p uchraydigan oqsil qaysi?",
+    "options": [
+      "Globulinlar",
+      "Albumin",
+      "Fibrinogen",
+      "Gistonlar"
+    ],
+    "answer": "Albumin"
+  },
+  {
+    "question": "Insulin gormoni qaysi organ tomonidan ishlab chiqariladi?",
+    "options": [
+      "Jigar",
+      "Buyrak usti bezi",
+      "Oshqozon osti bezi (Langerhans orolchalari)",
+      "Qizilo‘ngach"
+    ],
+    "answer": "Oshqozon osti bezi (Langerhans orolchalari)"
+  },
+  {
+    "question": "“Biogeotsenoz” tushunchasini kim fanga kiritgan?",
+    "options": [
+      "Vernadskiy",
+      "Beklemishev",
+      "Darwin",
+      "Timiryazev"
+    ],
+    "answer": "Beklemishev"
+  },
+  {
+    "question": "Evolyutsion nazariyaga ko‘ra, odamning eng yaqin qarindoshi qaysi primat hisoblanadi?",
+    "options": [
+      "Gibbon",
+      "Orangutan",
+      "Shimpanze",
+      "Gorilla"
+    ],
+    "answer": "Shimpanze"
+  },
+  {
+    "question": "DNKdagi nukleotidlar orasidagi bog‘lanish turi qanday?",
+    "options": [
+      "Peptid bog‘",
+      "Fosfodiester bog‘",
+      "Vodorod bog‘",
+      "Glikozid bog‘"
+    ],
+    "answer": "Fosfodiester bog‘"
+  },
+  {
+    "question": "Hujayra membranasi orqali moddalar o‘tishida osmos qanday jarayon?",
+    "options": [
+      "Moddalarning faol o‘tishi",
+      "Suvning passiv o‘tishi",
+      "Ionlar uchun aktiv transport",
+      "Makromolekulalarning pinotsitozi"
+    ],
+    "answer": "Suvning passiv o‘tishi"
+  },
+  {
+    "question": "Mutatsiyalarning irsiy bo‘lishi qaysi hujayralarda sodir bo‘lganda kuzatiladi?",
+    "options": [
+      "Somatik hujayralarda",
+      "Gametalarda",
+      "Nerv hujayralarida",
+      "Eritrositlarda"
+    ],
+    "answer": "Gametalarda"
+  },
+  {
+    "question": "Qonning ivishida fibrin hosil bo‘lishiga qaysi oqsil ishtirok etadi?",
+    "options": [
+      "Globulin",
+      "Albumin",
+      "Fibrinogen",
+      "Trombin"
+    ],
+    "answer": "Fibrinogen"
+  },
+  {
+    "question": "Odam skeletida nechta juft qovurg‘a mavjud?",
+    "options": [
+      "10 juft",
+      "12 juft",
+      "14 juft",
+      "24 juft"
+    ],
+    "answer": "12 juft"
+  },
+  {
+    "question": "Odamda vitamin D yetishmovchiligi qaysi kasallikka olib keladi?",
+    "options": [
+      "Beri-beri",
+      "Raxit",
+      "Skorbut",
+      "Anemiya"
+    ],
+    "answer": "Raxit"
+  },
+  {
+    "question": "Biotexnologiyada rekombinant DNK yaratishda qaysi ferment ishlatiladi?",
+    "options": [
+      "Ligaza",
+      "Amilaza",
+      "Lipaza",
+      "ATP-sintaza"
+    ],
+    "answer": "Ligaza"
+  },
+  {
+    "question": "Qaysi jarayon orqali mitoxondriyada ATP sintezi sodir bo‘ladi?",
+    "options": [
+      "Proton gradienti orqali",
+      "DNK replikatsiyasi orqali",
+      "RNK sintezi orqali",
+      "Diffuziya orqali"
+    ],
+    "answer": "Proton gradienti orqali"
+  },
+  {
+    "question": "Odam immun tizimining hujayraviy elementi qaysi?",
+    "options": [
+      "Limfotsitlar",
+      "Eritrotsitlar",
+      "Trombotsitlar",
+      "Leykotsitlar"
+    ],
+    "answer": "Limfotsitlar"
+  },
+  {
+    "question": "Biogeokimyoviy sikllarda azot fiksatsiyasini qaysi organizmlar amalga oshiradi?",
+    "options": [
+      "Ko‘k-yashil suv o‘tlar",
+      "Zamburug‘lar",
+      "Qizil suvo‘tlar",
+      "Hujayra devorsiz bakteriyalar"
+    ],
+    "answer": "Ko‘k-yashil suv o‘tlar"
+  },
+  {
+    "question": "Evolyutsiya nazariyasiga ko‘ra, tabiiy tanlanishning asosiy mexanizmi nima?",
+    "options": [
+      "Mutatsiyalar",
+      "Variatsiya va kurash",
+      "Gibridizatsiya",
+      "Sun’iy seleksiya"
+    ],
+    "answer": "Variatsiya va kurash"
+  },
+  {
+    "question": "Qonning kislorod tashish qobiliyati qaysi modda bilan bog‘liq?",
+    "options": [
+      "Miyoglobin",
+      "Gemoglobin",
+      "Fibrin",
+      "Trombin"
+    ],
+    "answer": "Gemoglobin"
+  },
+  {
+    "question": "Odam organizmida asosiy gaz almashinuvi qayerda sodir bo‘ladi?",
+    "options": [
+      "O‘pka alveolalarida",
+      "Qon tomirlarida",
+      "Jigar hujayralarida",
+      "Yurak qorinchalarida"
+    ],
+    "answer": "O‘pka alveolalarida"
+  },
+  {
+    "question": "Quyidagi qaysi ferment DNKdagi xatoliklarni tuzatishda ishtirok etadi?",
+    "options": [
+      "DNK-ligaza",
+      "Lipaza",
+      "Amilaza",
+      "ATP-sintaza"
+    ],
+    "answer": "DNK-ligaza"
+  },
+  {
+    "question": "Sitoxromlar qaysi jarayonda ishtirok etadi?",
+    "options": [
+      "Fotosintez va nafas olish zanjirida elektron tashishda",
+      "DNK replikatsiyasida",
+      "Transkripsiyada",
+      "Oqsil sintezida"
+    ],
+    "answer": "Fotosintez va nafas olish zanjirida elektron tashishda"
+  },
+  {
+    "question": "Odamning yurak-qon tomir tizimida kichik qon aylanishi qayerdan boshlanadi?",
+    "options": [
+      "Chap qorinchadan",
+      "O‘ng qorinchadan",
+      "Chap bo‘lmachadan",
+      "O‘ng bo‘lmachadan"
+    ],
+    "answer": "O‘ng qorinchadan"
+  },
+  {
+    "question": "Nerv impulsini sinaps orqali o‘tkazuvchi moddalar nima deyiladi?",
+    "options": [
+      "Fermentlar",
+      "Mediatorlar",
+      "Ionlar",
+      "Peptidlar"
+    ],
+    "answer": "Mediatorlar"
+  },
+  {
+    "question": "Turgor bosimi hujayrada qaysi jarayon natijasida yuzaga keladi?",
+    "options": [
+      "Fotosintez",
+      "Osmos",
+      "Diffuziya",
+      "Transpiratsiya"
+    ],
+    "answer": "Osmos"
+  },
+  {
+    "question": "Odam DNKsi necha juft xromosomadan tashkil topgan?",
+    "options": [
+      "22 juft",
+      "23 juft",
+      "24 juft",
+      "46 juft"
+    ],
+    "answer": "23 juft"
+  },
+  {
+    "question": "Qaysi RNK turi oqsil sintezining dastlabki bosqichida ishtirok etadi?",
+    "options": [
+      "tRNK",
+      "rRNK",
+      "mRNK",
+      "snRNK"
+    ],
+    "answer": "mRNK"
+  },
+  {
+    "question": "Suyak to‘qimasini mustahkamlaydigan mineral modda qaysi?",
+    "options": [
+      "NaCl",
+      "Ca3(PO4)2",
+      "MgSO4",
+      "FeCl3"
+    ],
+    "answer": "Ca3(PO4)2"
+  },
+  {
+    "question": "Ichaklarda ovqatni parchalaydigan fermentlar asosan qayerda ishlab chiqariladi?",
+    "options": [
+      "Jigarda",
+      "Oshqozon osti bezida",
+      "Buyrakda",
+      "Qizilo‘ngachda"
+    ],
+    "answer": "Oshqozon osti bezida"
+  },
+  {
+    "question": "Biosferadagi asosiy energiya manbai qaysi?",
+    "options": [
+      "Quyosh",
+      "Oy",
+      "Atmosfera",
+      "Biosintez"
+    ],
+    "answer": "Quyosh"
+  },
+  {
+    "question": "Eukariot hujayralarda ribosomalar qayerda joylashgan?",
+    "options": [
+      "Faqat sitoplazmada",
+      "Sitoplazma va ER yuzasida",
+      "Faqat yadroning ichida",
+      "Faqat mitoxondriyada"
+    ],
+    "answer": "Sitoplazma va ER yuzasida"
+  },
+  {
+    "question": "Odamda A guruh qon belgilanishi qaysi antigen bilan bog‘liq?",
+    "options": [
+      "Antigen B",
+      "Antigen A",
+      "Antigen AB",
+      "Antigen O"
+    ],
+    "answer": "Antigen A"
+  },
+  {
+    "question": "Fotosintezda suv molekulalari parchalanganda qaysi gaz ajralib chiqadi?",
+    "options": [
+      "CO2",
+      "O2",
+      "H2",
+      "N2"
+    ],
+    "answer": "O2"
+  },
+  {
+    "question": "Mutatsiya natijasida nukleotid qo‘shilishi qanday o‘zgarish hisoblanadi?",
+    "options": [
+      "Transversiya",
+      "Frameshift mutatsiya",
+      "Deletsion mutatsiya",
+      "Substitutsiya"
+    ],
+    "answer": "Frameshift mutatsiya"
+  },
+  {
+    "question": "Qon aylanish tizimida yurak-qon tomir klapanlarining asosiy vazifasi nima?",
+    "options": [
+      "Yurak qisqarishini tezlashtirish",
+      "Qon oqimini bir yo‘nalishda ta’minlash",
+      "Qonni kislorod bilan boyitish",
+      "Yurakning zarb hajmini oshirish"
+    ],
+    "answer": "Qon oqimini bir yo‘nalishda ta’minlash"
+  },
+  {
+    "question": "Azot asoslari juftligida qaysi bog‘lanishlar hosil bo‘ladi?",
+    "options": [
+      "Ion bog‘lanish",
+      "Kovalent bog‘lanish",
+      "Vodorod bog‘lanish",
+      "Ester bog‘lanish"
+    ],
+    "answer": "Vodorod bog‘lanish"
+  },
+  {
+    "question": "“Gen injiniringi” atamasi birinchi marta qachon qo‘llangan?",
+    "options": [
+      "1960-yillar",
+      "1920-yillar",
+      "1940-yillar",
+      "2000-yillar"
+    ],
+    "answer": "1960-yillar"
+  },
+  {
+    "question": "Odam organizmida eng katta ichki organ qaysi?",
+    "options": [
+      "Yurak",
+      "Jigar",
+      "O‘pka",
+      "Oshqozon"
+    ],
+    "answer": "Jigar"
+  },
+  {
+    "question": "Ekologik piramida tushunchasini kim ilmiy asoslab bergan?",
+    "options": [
+      "Elton",
+      "Darwin",
+      "Mendel",
+      "Lamarck"
+    ],
+    "answer": "Elton"
+  },
+  {
+    "question": "DNK replikatsiyasida helikazaning vazifasi nimadan iborat?",
+    "options": [
+      "Nukleotidlarni biriktirish",
+      "DNK zanjirini uzib yangisini sintez qilish",
+      "Ikki spiralni ochib, vodorod bog‘larini uzish",
+      "RNK primerini olib tashlash"
+    ],
+    "answer": "Ikki spiralni ochib, vodorod bog‘larini uzish"
+  },
+  {
+    "question": "Transkripsiyada promotor sohasining asosiy roli qanday?",
+    "options": [
+      "RNKni degradatsiya qilish",
+      "RNK polimerazani bog‘lab, transkripsiyani boshlash",
+      "Intronnarni kesib tashlash",
+      "Nukleazalarni faollashtirish"
+    ],
+    "answer": "RNK polimerazani bog‘lab, transkripsiyani boshlash"
+  },
+  {
+    "question": "Genetik kodning degenerativligi nimani bildiradi?",
+    "options": [
+      "Har bir kodon faqat bitta aminokislotani bildiradi",
+      "Bir nechta kodon bir xil aminokislotani kodlashi mumkin",
+      "Kodonlar ustma-ust keladi",
+      "Kodonlarning uchlikdan iboratligi"
+    ],
+    "answer": "Bir nechta kodon bir xil aminokislotani kodlashi mumkin"
+  },
+  {
+    "question": "Meiozda xromosomalar “krossover” jarayonini qaysi bosqichda amalga oshiradi?",
+    "options": [
+      "Profaza I",
+      "Metafaza I",
+      "Anafaza II",
+      "Telofaza II"
+    ],
+    "answer": "Profaza I"
+  },
+  {
+    "question": "Hujayra membranasi orqali moddalar tashilishida natriy-kaliy nasosining roli qanday?",
+    "options": [
+      "Passiv diffuziyani ta’minlaydi",
+      "ATP sarflab ionlarni qarama-qarshi yo‘nalishda tashiydi",
+      "Osmos tezligini oshiradi",
+      "Proton gradientini hosil qiladi"
+    ],
+    "answer": "ATP sarflab ionlarni qarama-qarshi yo‘nalishda tashiydi"
+  },
+  {
+    "question": "Fotosistem II ning asosiy vazifasi nima?",
+    "options": [
+      "NADPH sintezi",
+      "Suvni parchalab kislorod chiqarish",
+      "Rubisko fermentini faollashtirish",
+      "ATP hosil qilish"
+    ],
+    "answer": "Suvni parchalab kislorod chiqarish"
+  },
+  {
+    "question": "Krassulasean kislota metabolizmi (CAM) o‘simliklarga qanday afzallik beradi?",
+    "options": [
+      "Faqat kunduzgi fotosintez",
+      "Kechasi CO₂ fiksatsiyasi orqali suvni tejash",
+      "Oksigenni tezroq chiqarish",
+      "Proton gradientini kuchaytirish"
+    ],
+    "answer": "Kechasi CO₂ fiksatsiyasi orqali suvni tejash"
+  },
+  {
+    "question": "Quyidagi qaysi hayvonlarda ikki qavatli hujayra tuzilishi kuzatiladi (diblastic)?",
+    "options": [
+      "Platelmintlar",
+      "Knidariyalar (gidroidlar)",
+      "Nematodlar",
+      "Annelidlar"
+    ],
+    "answer": "Knidariyalar (gidroidlar)"
+  },
+  {
+    "question": "Inson yuragining qaysi qismi eng yuqori bosim hosil qiladi?",
+    "options": [
+      "O‘ng bo‘lmacha",
+      "Chap qorinchasi",
+      "O‘ng qorinchasi",
+      "Chap bo‘lmacha"
+    ],
+    "answer": "Chap qorinchasi"
+  },
+  {
+    "question": "T-limfotsitlarning asosiy vazifasi nima?",
+    "options": [
+      "Antitelalarni ishlab chiqarish",
+      "Hujayraviy immun javobni ta’minlash",
+      "Qon ivishini tezlashtirish",
+      "Eritrotsitlarni parchalanishini boshqarish"
+    ],
+    "answer": "Hujayraviy immun javobni ta’minlash"
+  },
+  {
+    "question": "Biotsenozdagi trofik darajalar tartibi to‘g‘ri ko‘rsatilgan qatorni belgilang:",
+    "options": [
+      "Producent → Konsument → Reduktor",
+      "Konsument → Producent → Reduktor",
+      "Reduktor → Producent → Konsument",
+      "Konsument → Reduktor → Producent"
+    ],
+    "answer": "Producent → Konsument → Reduktor"
+  },
+  {
+    "question": "Darvin evolyutsiya nazariyasida asosiy omil sifatida nimani ko‘rsatgan?",
+    "options": [
+      "Mutatsiyalar",
+      "Tabiiy tanlanish",
+      "Genetik drift",
+      "Sun’iy seleksiya"
+    ],
+    "answer": "Tabiiy tanlanish"
+  },
+  {
+    "question": "Odamning qaysi organi ichki sekretsiya bezi hisoblanadi?",
+    "options": [
+      "Jigar",
+      "Gipofiz",
+      "O‘pka",
+      "Talog‘"
+    ],
+    "answer": "Gipofiz"
+  },
+  {
+    "question": "DNKning matritsali ipida triplet “TAC” joylashgan bo‘lsa, unga mos mRNK kodoni qaysi?",
+    "options": [
+      "AUG",
+      "UAC",
+      "GUA",
+      "ATG"
+    ],
+    "answer": "AUG"
+  },
+  {
+    "question": "Sitoxromlar qaysi jarayonning tarkibiy qismi?",
+    "options": [
+      "DNK replikatsiyasi",
+      "Elektron tashish zanjiri",
+      "Mitoz bo‘linish",
+      "Translatsiya"
+    ],
+    "answer": "Elektron tashish zanjiri"
+  },
+  {
+    "question": "Bakteriyalarda genetik material almashinuvi qaysi yo‘l bilan sodir bo‘lmaydi?",
+    "options": [
+      "Transformatsiya",
+      "Transduktsiya",
+      "Kon’yugatsiya",
+      "Mitotik bo‘linish"
+    ],
+    "answer": "Mitotik bo‘linish"
+  },
+  {
+    "question": "Odamda CO₂ning asosiy qismi qonda qanday tashiladi?",
+    "options": [
+      "Eritrotsitlarda gemoglobinga bog‘lanib",
+      "Plazmada erigan holda",
+      "Bikarbonat shaklida",
+      "Karbamino birikma sifatida"
+    ],
+    "answer": "Bikarbonat shaklida"
+  },
+  {
+    "question": "O‘simliklarda suvning asosiy ko‘tarilish mexanizmi qaysi kuchga asoslanadi?",
+    "options": [
+      "Osmotik bosim",
+      "Transpiratsion so‘rish",
+      "Kapillyarlik",
+      "Gravitatsiya"
+    ],
+    "answer": "Transpiratsion so‘rish"
+  },
+  {
+    "question": "Odamda nerv impulsini tezlashtiruvchi tuzilma nima?",
+    "options": [
+      "Sinaps",
+      "Miyelin qobiq",
+      "Akson terminali",
+      "Neyrotransmitterlar"
+    ],
+    "answer": "Miyelin qobiq"
+  },
+  {
+    "question": "Qon plazmasida immunoglobulinlarning vazifasi nima?",
+    "options": [
+      "Eritrotsitlarni parchalanishini oldini olish",
+      "Antijenlarga qarshi maxsus himoya ta’minlash",
+      "Suv balansini saqlash",
+      "Qon ivishini boshqarish"
+    ],
+    "answer": "Antijenlarga qarshi maxsus himoya ta’minlash"
+  },
+  {
+    "question": "Fotosintez jarayonida RuBisCO fermentining asosiy roli nima?",
+    "options": [
+      "CO₂ni fiksatsiya qilish",
+      "Suvni oksidlab O₂ ajratish",
+      "ATP sintezini kataliz qilish",
+      "NADPH hosil qilish"
+    ],
+    "answer": "CO₂ni fiksatsiya qilish"
+  },
+  {
+    "question": "Qaysi organizmda notexik (radial) simmetriya kuzatiladi?",
+    "options": [
+      "Annelidlar",
+      "Knidariyalar",
+      "Platelmintlar",
+      "Umurtqalilar"
+    ],
+    "answer": "Knidariyalar"
+  },
+  {
+    "question": "Odamda vitamin B12 yetishmovchiligi qanday kasallikka olib keladi?",
+    "options": [
+      "Skorbut",
+      "Pernitsioz anemiya",
+      "Raxit",
+      "Beri-beri"
+    ],
+    "answer": "Pernitsioz anemiya"
+  },
+  {
+    "question": "Oqsil biosintezida ribosomaning kichik subbirligi vazifasi qanday?",
+    "options": [
+      "Aminokislotani bog‘lash",
+      "mRNKni o‘qib chiqish",
+      "Peptid bog‘ hosil qilish",
+      "tRNKni faollashtirish"
+    ],
+    "answer": "mRNKni o‘qib chiqish"
+  },
+  {
+    "question": "Odamda qonning ivishini tezlashtiruvchi asosiy ion qaysi?",
+    "options": [
+      "Na⁺",
+      "K⁺",
+      "Ca²⁺",
+      "Cl⁻"
+    ],
+    "answer": "Ca²⁺"
+  },
+  {
+    "question": "Hujayra siklida DNKning replikatsiyasi qaysi bosqichda sodir bo‘ladi?",
+    "options": [
+      "G1",
+      "S faza",
+      "G2",
+      "M faza"
+    ],
+    "answer": "S faza"
+  },
+  {
+    "question": "Yashil o‘simliklarda nafas olishning oxirgi mahsuloti nima?",
+    "options": [
+      "ATP va H₂O",
+      "CO₂ va kislorod",
+      "Glyukoza va kislorod",
+      "NADPH va ATP"
+    ],
+    "answer": "ATP va H₂O"
+  },
+  {
+    "question": "Prokariot hujayralarda DNK qayerda joylashadi?",
+    "options": [
+      "Yadroda",
+      "Nukleoid hududida",
+      "Mitoxondriyada",
+      "Plastidlar ichida"
+    ],
+    "answer": "Nukleoid hududida"
+  },
+  {
+    "question": "Odam yuragida “His tolalari”ning asosiy vazifasi qanday?",
+    "options": [
+      "Yurak qisqarishini boshlash",
+      "Qorincha mushaklariga impuls yetkazish",
+      "Qonni chiqarib yuborish",
+      "Qon bosimini tartibga solish"
+    ],
+    "answer": "Qorincha mushaklariga impuls yetkazish"
+  },
+  {
+    "question": "Genetik drift ko‘proq qaysi populyatsiyalarda sezilarli ta’sir qiladi?",
+    "options": [
+      "Katta populyatsiyalarda",
+      "Kichik populyatsiyalarda",
+      "Barqaror populyatsiyalarda",
+      "Genetik oqim bo‘lgan populyatsiyalarda"
+    ],
+    "answer": "Kichik populyatsiyalarda"
+  },
+  {
+    "question": "Odam tanasida eng katta limfoid organ qaysi?",
+    "options": [
+      "Timus",
+      "Talog‘",
+      "Limon tugunlari",
+      "Qizil ilik"
+    ],
+    "answer": "Talog‘"
+  },
+  {
+    "question": "Ekotizimlarda energiya oqimi qaysi qonun asosida harakat qiladi?",
+    "options": [
+      "Entropiya qonuni",
+      "Arximed qonuni",
+      "Nyuton qonunlari",
+      "Dalton qonuni"
+    ],
+    "answer": "Entropiya qonuni"
+  },
+  {
+    "question": "DNK va RNK orasidagi asosiy farq nima?",
+    "options": [
+      "DNKda adenin, RNKda guanin mavjud",
+      "DNKda timin, RNKda uratsil mavjud",
+      "DNK ikki zanjirli, RNK esa har doim ikki zanjirli",
+      "DNK faqat yadroda, RNK faqat sitoplazmada"
+    ],
+    "answer": "DNKda timin, RNKda uratsil mavjud"
+  },
+  {
+    "question": "Odam skeletida nechta suyak mavjud?",
+    "options": [
+      "200",
+      "206",
+      "210",
+      "208"
+    ],
+    "answer": "206"
+  },
+  {
+    "question": "Immun tizimida fagotsitoz qaysi hujayralar tomonidan amalga oshiriladi?",
+    "options": [
+      "Limfotsitlar",
+      "Makrofaglar",
+      "Eritrotsitlar",
+      "Trombotsitlar"
+    ],
+    "answer": "Makrofaglar"
+  },
+  {
+    "question": "Evolyutsiya jarayonida odamning ilk ajdodlari qanday yurish uslubiga ega bo‘lgan?",
+    "options": [
+      "To‘rt oyoqli yurish",
+      "To‘liq ikki oyoqli yurish",
+      "Uzoq masofali sakrash",
+      "Vertikal osilish"
+    ],
+    "answer": "To‘rt oyoqli yurish"
+  },
+  {
+    "question": "O‘simliklarda transpiratsiya asosan qaysi organ orqali amalga oshadi?",
+    "options": [
+      "Ildiz",
+      "Barg",
+      "Poya",
+      "Gulkosa"
+    ],
+    "answer": "Barg"
+  },
+  {
+    "question": "Qonning pH darajasi odatda nechaga teng?",
+    "options": [
+      "6.8–7.0",
+      "7.35–7.45",
+      "7.8–8.0",
+      "7.0–7.2"
+    ],
+    "answer": "7.35–7.45"
+  },
+  {
+    "question": "Odamda kislorod bilan ta’minlashda asosiy nafas olish muskuli qaysi?",
+    "options": [
+      "Qovurg‘a oralig‘i muskullari",
+      "Diafragma",
+      "Yurak mushagi",
+      "Qorin muskullari"
+    ],
+    "answer": "Diafragma"
+  },
+  {
+    "question": "Evolyutsiyada izolyatsiyaning asosiy turlari qaysilar?",
+    "options": [
+      "Biogeografik, ekologik, reproduktiv",
+      "Anatomik, fiziologik, genetik",
+      "Termodinamik, fizik, kimyoviy",
+      "Endemik, relikt, dominant"
+    ],
+    "answer": "Biogeografik, ekologik, reproduktiv"
+  },
+  {
+    "question": "O‘simliklarda generativ organlar qaysilar?",
+    "options": [
+      "Barg va poya",
+      "Ildiz va barg",
+      "Gullar va mevalar",
+      "Poya va ildiz"
+    ],
+    "answer": "Gullar va mevalar"
+  },
+  {
+    "question": "Prokariot hujayrada oqsil sintezida ishtirok etadigan ribosomaning turi qaysi?",
+    "options": [
+      "80S",
+      "70S",
+      "50S",
+      "30S"
+    ],
+    "answer": "70S"
+  },
+  {
+    "question": "Qaysi organ endokrin va ekzokrin funksiyalarni birgalikda bajaradi?",
+    "options": [
+      "Oshqozon osti bezi",
+      "Jigar",
+      "Gipofiz",
+      "Timus"
+    ],
+    "answer": "Oshqozon osti bezi"
+  },
+  {
+    "question": "Odamda asab tizimining markaziy qismi qaysi?",
+    "options": [
+      "Periferik nervlar",
+      "Miyacha",
+      "Bosh miya va orqa miya",
+      "Sensor nervlar"
+    ],
+    "answer": "Bosh miya va orqa miya"
+  },
+  {
+    "question": "Evolyutsiya nazariyasiga ko‘ra, tabiiy tanlanish qaysi birlik darajasida amalga oshadi?",
+    "options": [
+      "Hujayra darajasida",
+      "Populyatsiya darajasida",
+      "Organ darajasida",
+      "Biogeotsenoz darajasida"
+    ],
+    "answer": "Populyatsiya darajasida"
+  },
+  {
+    "question": "DNK polimeraza I bakteriyalarda qanday vazifani bajaradi?",
+    "options": [
+      "RNK primerini sintez qiladi",
+      "Primerlarni olib tashlaydi va DNK bilan to‘ldiradi",
+      "DNK ikki zanjirini ajratadi",
+      "Transkripsiyani boshlaydi"
+    ],
+    "answer": "Primerlarni olib tashlaydi va DNK bilan to‘ldiradi"
+  },
+  {
+    "question": "Transkripsiya jarayonida promouter qismi qayerda joylashadi?",
+    "options": [
+      "Intronda",
+      "Kodlash hududida",
+      "Gen oldida",
+      "Terminator qismida"
+    ],
+    "answer": "Gen oldida"
+  },
+  {
+    "question": "DNK replikatsiyasi jarayonida “leading strand” qanday xususiyatga ega?",
+    "options": [
+      "Diskontinual sintezlanadi",
+      "Uzluksiz sintezlanadi",
+      "RNK polimeraza ishtirokida hosil bo‘ladi",
+      "Telomerda boshlanadi"
+    ],
+    "answer": "Uzluksiz sintezlanadi"
+  },
+  {
+    "question": "Genetik kodning asosiy xususiyatlaridan biri qaysi?",
+    "options": [
+      "Bir aminokislota uchun birgina kodon mavjud",
+      "U ortiqcha (redundant) hisoblanadi",
+      "Kodonlar o‘zaro ustma-ust keladi",
+      "Har doim ikki nukleotidli kodlardan iborat"
+    ],
+    "answer": "U ortiqcha (redundant) hisoblanadi"
+  },
+  {
+    "question": "Agar heterozigot genotip AaBb krossingover 10% bo‘lsa, kutiladigan gametalar qanday bo‘ladi?",
+    "options": [
+      "45% AB, 45% ab, 5% Ab, 5% aB",
+      "25% dan teng to‘rt xil",
+      "50% AB, 50% ab",
+      "90% parental, 10% mutatsion"
+    ],
+    "answer": "45% AB, 45% ab, 5% Ab, 5% aB"
+  },
+  {
+    "question": "Mutatsiyalarni induksiya qiluvchi ultrabinafsha nurlar asosan qaysi DNK shikastlanishini chaqiradi?",
+    "options": [
+      "Guaninning depurinatsiyasi",
+      "Timin dimerlari",
+      "Fosfodiester uzilishi",
+      "Sitozin deaminatsiyasi"
+    ],
+    "answer": "Timin dimerlari"
+  },
+  {
+    "question": "Mitozning qaysi bosqichida kinetoxor mikronaychalari qisqarib, xromatidlar qutblarga ajraladi?",
+    "options": [
+      "Profaza",
+      "Metafaza",
+      "Anafaza",
+      "Telofaza"
+    ],
+    "answer": "Anafaza"
+  },
+  {
+    "question": "Meioz I va meioz II asosiy farqi nimada?",
+    "options": [
+      "Meioz I da homolog juftlar ajraladi",
+      "Meioz II da crossing-over sodir bo‘ladi",
+      "Meioz I haploid hujayra beradi",
+      "Meioz II da xromosomalar ko‘payadi"
+    ],
+    "answer": "Meioz I da homolog juftlar ajraladi"
+  },
+  {
+    "question": "Kambiy qaysi to‘qimalar o‘rtasida joylashadi?",
+    "options": [
+      "Ksilema va floema",
+      "Epidermis va mezofil",
+      "Periderma va floema",
+      "Floema va perisikl"
+    ],
+    "answer": "Ksilema va floema"
+  },
+  {
+    "question": "Odam yuragi qaysi fazada bo‘lganda qorincha bo‘shlig‘idan qon chiqadi?",
+    "options": [
+      "Diastola",
+      "Sistolada",
+      "Repolyarizatsiya",
+      "Relaksatsiya"
+    ],
+    "answer": "Sistolada"
+  },
+  {
+    "question": "Odamda qaysi gormon insulin bilan antagonistik ta’sir ko‘rsatadi?",
+    "options": [
+      "Somatotropin",
+      "Glukagon",
+      "Oksitotsin",
+      "Tiroksin"
+    ],
+    "answer": "Glukagon"
+  },
+  {
+    "question": "Gemopoez jarayonida eritrotsitlar qaysi organlarda ko‘proq hosil bo‘ladi?",
+    "options": [
+      "Jigar va taloq",
+      "Qizil ilik",
+      "Limfa tugunlari",
+      "Timus"
+    ],
+    "answer": "Qizil ilik"
+  },
+  {
+    "question": "Interferonlar qaysi hujayralar tomonidan ishlab chiqariladi?",
+    "options": [
+      "Eritrotsitlar",
+      "Virus bilan zararlangan hujayralar",
+      "B-limfotsitlar",
+      "Neytrofillar"
+    ],
+    "answer": "Virus bilan zararlangan hujayralar"
+  },
+  {
+    "question": "Immun tizimda B-limfotsitlarning asosiy vazifasi nima?",
+    "options": [
+      "Antitelo ishlab chiqarish",
+      "Fagotsitoz qilish",
+      "Sitotoksik hujum",
+      "Allergik reaksiya keltirish"
+    ],
+    "answer": "Antitelo ishlab chiqarish"
+  },
+  {
+    "question": "Populyatsiyada allel chastotalarining o‘zgarmasligi qaysi qonun bilan ifodalanadi?",
+    "options": [
+      "Darvin qonuni",
+      "Hardy-Weinberg qonuni",
+      "Mendel qonuni",
+      "Lamarck qonuni"
+    ],
+    "answer": "Hardy-Weinberg qonuni"
+  },
+  {
+    "question": "Insonning kelib chiqishi nazariyalaridan “monosentrizm” nimani ta’kidlaydi?",
+    "options": [
+      "Inson bir necha markazda paydo bo‘lgan",
+      "Inson yagona markazdan tarqalgan",
+      "Inson to‘satdan paydo bo‘lgan",
+      "Inson hayvonlardan kelib chiqmagan"
+    ],
+    "answer": "Inson yagona markazdan tarqalgan"
+  },
+  {
+    "question": "Molekulyar biologiyada restriksion endonukleazalar qanday vazifani bajaradi?",
+    "options": [
+      "Nukleotidlarni sintez qiladi",
+      "DNKni aniq joylarda kesadi",
+      "RNKni DNKga aylantiradi",
+      "Oqsillarni parchalaydi"
+    ],
+    "answer": "DNKni aniq joylarda kesadi"
+  },
+  {
+    "question": "Plazmidlar bakteriyada qanday ahamiyatga ega?",
+    "options": [
+      "Yadro vazifasini bajaradi",
+      "Qo‘shimcha genetik ma’lumot tashiydi",
+      "Oqsil sintezini boshqaradi",
+      "Faqat mutatsiyaga olib keladi"
+    ],
+    "answer": "Qo‘shimcha genetik ma’lumot tashiydi"
+  },
+  {
+    "question": "Hujayra membranasi tarkibida qaysi moddalar eng ko‘p uchraydi?",
+    "options": [
+      "Nuklein kislotalar",
+      "Fosfolipidlar",
+      "Oqsillar",
+      "Polisaxaridlar"
+    ],
+    "answer": "Fosfolipidlar"
+  },
+  {
+    "question": "Qaysi o‘simliklarda ikki urug‘lanish kuzatiladi?",
+    "options": [
+      "Jigarxayvonlarda",
+      "Gulli o‘simliklarda",
+      "Qirqquloqlarda",
+      "Qoramosslarda"
+    ],
+    "answer": "Gulli o‘simliklarda"
+  },
+  {
+    "question": "Zoologiyada qaysi guruh hayvonlarda notoxord butun umr saqlanadi?",
+    "options": [
+      "Siklostomlarda",
+      "Sudralib yuruvchilar",
+      "Sutemizuvchilar",
+      "Balyklar"
+    ],
+    "answer": "Siklostomlarda"
+  },
+  {
+    "question": "Sutemizuvchilar nafas olish tizimida alveolalarning asosiy vazifasi nima?",
+    "options": [
+      "Havo oqimini tartibga solish",
+      "Gaz almashinuvi",
+      "Qonni filtrlash",
+      "Havo bosimini pasaytirish"
+    ],
+    "answer": "Gaz almashinuvi"
+  },
+  {
+    "question": "Yurakning “His tutami” qaysi funksiyani bajaradi?",
+    "options": [
+      "Yurak klapanlarini ochadi",
+      "Impulsni qorinchalarga uzatadi",
+      "Yurak mushaklarini qisqartiradi",
+      "Qonni chiqaradi"
+    ],
+    "answer": "Impulsni qorinchalarga uzatadi"
+  },
+  {
+    "question": "Qaysi gormon qalqonsimon bezda ishlab chiqiladi?",
+    "options": [
+      "Insulin",
+      "Tiroksin",
+      "Adrenalin",
+      "Somatotropin"
+    ],
+    "answer": "Tiroksin"
+  },
+  {
+    "question": "Ekologiyada trofik daraja nima?",
+    "options": [
+      "Hududning mikroiqlimi",
+      "Oziq zanjiridagi o‘rni",
+      "Populyatsiya soni",
+      "Suv aylanishi"
+    ],
+    "answer": "Oziq zanjiridagi o‘rni"
+  },
+  {
+    "question": "Qaysi ekologik guruhdagi o‘simliklar nam sharoitga moslashgan?",
+    "options": [
+      "Ksserofitlar",
+      "Mezofitlar",
+      "Gigrofitlar",
+      "Halofitlar"
+    ],
+    "answer": "Gigrofitlar"
+  },
+  {
+    "question": "Biotexnologiyada “klonlash” tushunchasi nimani bildiradi?",
+    "options": [
+      "Mutatsiya hosil qilish",
+      "Genetik jihatdan bir xil nusxa olish",
+      "Tur o‘zgartirish",
+      "Sun’iy seleksiya"
+    ],
+    "answer": "Genetik jihatdan bir xil nusxa olish"
+  },
+  {
+    "question": "Insonda DNKning taxminiy umumiy uzunligi qancha?",
+    "options": [
+      "1 m",
+      "2 m",
+      "10 sm",
+      "10 m"
+    ],
+    "answer": "2 m"
+  },
+  {
+    "question": "Qaysi nukleotid RNKda uchraydi, ammo DNKda yo‘q?",
+    "options": [
+      "Timin",
+      "Uratsil",
+      "Adenin",
+      "Guanin"
+    ],
+    "answer": "Uratsil"
+  },
+  {
+    "question": "Agar bir gen 1500 nukleotiddan iborat bo‘lsa, u nechta aminokislota kodlay oladi?",
+    "options": [
+      "1500",
+      "500",
+      "3000",
+      "750"
+    ],
+    "answer": "500"
+  },
+  {
+    "question": "Sitoxrom oksidaza qayerda joylashgan?",
+    "options": [
+      "Golji apparati",
+      "Ichki mitoxondriya membranasida",
+      "Endoplazmatik to‘rda",
+      "Yadroda"
+    ],
+    "answer": "Ichki mitoxondriya membranasida"
+  },
+  {
+    "question": "Qaysi to‘qima faqat o‘simliklarda uchraydi?",
+    "options": [
+      "Epiteliy",
+      "Ksilema",
+      "Mushak",
+      "Nerv"
+    ],
+    "answer": "Ksilema"
+  },
+  {
+    "question": "Baliqlarda qancha qon aylanish doirasi mavjud?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "1"
+  },
+  {
+    "question": "Qonning qaysi elementi kislorod tashiydi?",
+    "options": [
+      "Leikotsit",
+      "Eritrotsit",
+      "Trombotsit",
+      "Plazma"
+    ],
+    "answer": "Eritrotsit"
+  },
+  {
+    "question": "Qaysi bezdan adrenalin ajraladi?",
+    "options": [
+      "Qalqonsimon bez",
+      "Buyrak usti bezi",
+      "Gipofiz",
+      "Jigar"
+    ],
+    "answer": "Buyrak usti bezi"
+  },
+  {
+    "question": "Darvin evolyutsion nazariyasining asosiy tushunchasi nima?",
+    "options": [
+      "Irsiyat",
+      "Kurash va tabiiy tanlanish",
+      "Mutatsiya",
+      "Drift"
+    ],
+    "answer": "Kurash va tabiiy tanlanish"
+  },
+  {
+    "question": "Qaysi irsiy kasallik autosom-retsessiv yo‘l bilan o‘tadi?",
+    "options": [
+      "Gemofiliya",
+      "Albinizm",
+      "Daltonizm",
+      "Gemosideroz"
+    ],
+    "answer": "Albinizm"
+  },
+  {
+    "question": "Insonda 46 xromosoma mavjud, meiozdan keyin gametalarda nechta xromosoma qoladi?",
+    "options": [
+      "23",
+      "46",
+      "92",
+      "12"
+    ],
+    "answer": "23"
+  },
+  {
+    "question": "Gen injiniringida “vektor” nima?",
+    "options": [
+      "Oqsil sintezi uchun ribosoma",
+      "Genlarni tashuvchi DNK molekulasi",
+      "Mutatsiyani hosil qiluvchi omil",
+      "Transkripsiyani bloklovchi oqsil"
+    ],
+    "answer": "Genlarni tashuvchi DNK molekulasi"
+  },
+  {
+    "question": "Eukariotlarda transkripsiyani boshlashda qaysi oqsil RNK polimerazani promouterga jalb qiladi?",
+    "options": [
+      "TATA-box binding protein",
+      "Sigma faktor",
+      "Ligaza",
+      "Telomeraza"
+    ],
+    "answer": "TATA-box binding protein"
+  },
+  {
+    "question": "Translatsiya jarayonida “wobble” gipotezasi nimani anglatadi?",
+    "options": [
+      "Bir kodon faqat bir tRNKni tanlaydi",
+      "Antikodonning 3-bazasi moslashuvchanlik ko‘rsatadi",
+      "Oqsil sintezida xatolik bo‘lmaydi",
+      "Kodonlar ustma-ust keladi"
+    ],
+    "answer": "Antikodonning 3-bazasi moslashuvchanlik ko‘rsatadi"
+  },
+  {
+    "question": "Agar DNKdagi bir nukleotid almashtirilsa va oqsilda aminokislota o‘zgarmasa, bu qanday mutatsiya hisoblanadi?",
+    "options": [
+      "Missens mutatsiya",
+      "Nonsens mutatsiya",
+      "Sinonim mutatsiya",
+      "Freymsheft mutatsiya"
+    ],
+    "answer": "Sinonim mutatsiya"
+  },
+  {
+    "question": "Mendelning ikkinchi qonuniga (mustaqil ajralish) istisno bo‘ladigan holat qaysi?",
+    "options": [
+      "Genlar mustaqil joylashganda",
+      "Bog‘langan genlar",
+      "Mutatsiya sodir bo‘lganda",
+      "Xromosoma soni oshganda"
+    ],
+    "answer": "Bog‘langan genlar"
+  },
+  {
+    "question": "Turner sindromida qaysi xromosoma buzilishi kuzatiladi?",
+    "options": [
+      "47, XXY",
+      "45, X0",
+      "47, +21",
+      "46, XY"
+    ],
+    "answer": "45, X0"
+  },
+  {
+    "question": "Mitoxondriya matriksida qaysi sikl amalga oshadi?",
+    "options": [
+      "Glikoliz",
+      "Krebs sikli",
+      "Oksidlovchi fosforlanish",
+      "Fotosintez"
+    ],
+    "answer": "Krebs sikli"
+  },
+  {
+    "question": "Hujayra membranasida oqsillar qanday asosiy vazifani bajaradi?",
+    "options": [
+      "Faqat strukturaviy",
+      "Transport, retseptorlik va fermentativ",
+      "DNK saqlash",
+      "Faqat energiya ishlab chiqarish"
+    ],
+    "answer": "Transport, retseptorlik va fermentativ"
+  },
+  {
+    "question": "Meioz I da xromosomalar qaysi bosqichda sinapsis hosil qiladi?",
+    "options": [
+      "Profaza I",
+      "Metafaza I",
+      "Anafaza I",
+      "Telofaza I"
+    ],
+    "answer": "Profaza I"
+  },
+  {
+    "question": "Xromosomaning markaziy qismini nima deb ataladi?",
+    "options": [
+      "Telomera",
+      "Sentromera",
+      "Kinetoxor",
+      "Xromatida"
+    ],
+    "answer": "Sentromera"
+  },
+  {
+    "question": "Fotosintezda Calvin siklining asosiy mahsuloti nima?",
+    "options": [
+      "NADPH",
+      "Glitserinaldegid-3-fosfat (G3P)",
+      "O2",
+      "Rubisko"
+    ],
+    "answer": "Glitserinaldegid-3-fosfat (G3P)"
+  },
+  {
+    "question": "CAM o‘simliklarda CO₂ qaysi organoiddagi vakuolalarda kechqurun fiksatsiya qilinadi?",
+    "options": [
+      "Plastida",
+      "Vakuolada",
+      "Mitoxondriyada",
+      "Ribosomada"
+    ],
+    "answer": "Vakuolada"
+  },
+  {
+    "question": "Ksilemada suv o‘tishi uchun asosiy kuch qaysi hisoblanadi?",
+    "options": [
+      "Osmotik bosim",
+      "Kapillyar kuch",
+      "Transpiratsiya tortish kuchi",
+      "Turgor bosimi"
+    ],
+    "answer": "Transpiratsiya tortish kuchi"
+  },
+  {
+    "question": "O‘simliklarning generativ organlari qaysi?",
+    "options": [
+      "Barg va ildiz",
+      "Gullari",
+      "Poya",
+      "Ksilema"
+    ],
+    "answer": "Gullari"
+  },
+  {
+    "question": "Protozoalarda oziqlanish qanday amalga oshadi?",
+    "options": [
+      "Faqat osmos",
+      "Fagotsitoz va pinotsitoz",
+      "Fotosintez",
+      "Diffraksiya"
+    ],
+    "answer": "Fagotsitoz va pinotsitoz"
+  },
+  {
+    "question": "Sutemizuvchilarda yurakning qaysi qismi qonni o‘pkaga yuboradi?",
+    "options": [
+      "Chap bo‘lmacha",
+      "O‘ng qorincha",
+      "Chap qorincha",
+      "O‘ng bo‘lmacha"
+    ],
+    "answer": "O‘ng qorincha"
+  },
+  {
+    "question": "Neyronlarda miyelin qavati qanday vazifani bajaradi?",
+    "options": [
+      "Signallarni sekinlashtiradi",
+      "Signallarni tezlashtiradi",
+      "Qonni filtrlaydi",
+      "Oqsil sintezini kuchaytiradi"
+    ],
+    "answer": "Signallarni tezlashtiradi"
+  },
+  {
+    "question": "Qaysi gormon metabolik tezlikni oshiradi?",
+    "options": [
+      "Oksitotsin",
+      "Tiroksin",
+      "Insulin",
+      "Glukagon"
+    ],
+    "answer": "Tiroksin"
+  },
+  {
+    "question": "Gemoglobin kislorod bilan bog‘lanishda qaysi ion asosiy rol o‘ynaydi?",
+    "options": [
+      "Na⁺",
+      "Fe²⁺",
+      "Mg²⁺",
+      "Zn²⁺"
+    ],
+    "answer": "Fe²⁺"
+  },
+  {
+    "question": "Immun tizimda T-xelper hujayralarining vazifasi nima?",
+    "options": [
+      "Eritrotsitlar sintezi",
+      "B-limfotsitlarni faollashtirish",
+      "Qon ivishini kuchaytirish",
+      "Neyronlarni qo‘zg‘atish"
+    ],
+    "answer": "B-limfotsitlarni faollashtirish"
+  },
+  {
+    "question": "Populyatsiyada allel chastotalari drift tufayli qachon tezroq o‘zgaradi?",
+    "options": [
+      "Juda katta populyatsiyada",
+      "Juda kichik populyatsiyada",
+      "Har doim bir xil",
+      "Mutatsiya yo‘qligida"
+    ],
+    "answer": "Juda kichik populyatsiyada"
+  },
+  {
+    "question": "Inson evolyutsiyasida Homo habilis qaysi xususiyat bilan ajralib turadi?",
+    "options": [
+      "Olovdan foydalanish",
+      "Oddiy mehnat qurollarini yasash",
+      "To‘liq tik yurish",
+      "Nutq shakllanishi"
+    ],
+    "answer": "Oddiy mehnat qurollarini yasash"
+  },
+  {
+    "question": "Analog organlarning xususiyati nima?",
+    "options": [
+      "Bir xil kelib chiqish, turli vazifa",
+      "Turli kelib chiqish, bir xil vazifa",
+      "Har doim bir xil shakl",
+      "Evolyutsion qarindoshlikni ko‘rsatadi"
+    ],
+    "answer": "Turli kelib chiqish, bir xil vazifa"
+  },
+  {
+    "question": "PCR usulida DNKni ko‘paytirish uchun qaysi ferment ishlatiladi?",
+    "options": [
+      "DNK ligaza",
+      "Taq-polimeraza",
+      "RNK polimeraza",
+      "Helikaza"
+    ],
+    "answer": "Taq-polimeraza"
+  },
+  {
+    "question": "Bakteriofag DNKni bakteriyaga qanday kiritadi?",
+    "options": [
+      "Butun virus kiradi",
+      "Faqat DNK quyruq orqali yuboriladi",
+      "Faqat kapsid kiradi",
+      "Endositoz orqali"
+    ],
+    "answer": "Faqat DNK quyruq orqali yuboriladi"
+  },
+  {
+    "question": "Lizosomaning asosiy vazifasi nima?",
+    "options": [
+      "Energiya ishlab chiqarish",
+      "Makromolekulalarni parchalash",
+      "Oqsil sintezi",
+      "DNKni saqlash"
+    ],
+    "answer": "Makromolekulalarni parchalash"
+  },
+  {
+    "question": "Xromosoma mutatsiyalaridan “inversiya” nima?",
+    "options": [
+      "Qismning ikki marta takrorlanishi",
+      "Qismning joyidan ajralib, teskariga ulanib qolishi",
+      "Qismning yo‘qolishi",
+      "Butun xromosomaning ko‘payishi"
+    ],
+    "answer": "Qismning joyidan ajralib, teskariga ulanib qolishi"
+  },
+  {
+    "question": "Calvin siklida CO₂ni fiksatsiya qiluvchi asosiy ferment qaysi?",
+    "options": [
+      "Sitoxrom oksidaza",
+      "Rubisko",
+      "PEP-karboksilaza",
+      "NADP-reduktaza"
+    ],
+    "answer": "Rubisko"
+  },
+  {
+    "question": "Hayvonlarda qaysi organ azot almashinuvining asosiy chiqindi mahsulotini chiqaradi?",
+    "options": [
+      "Jigar",
+      "Buyrak",
+      "Oshqozon",
+      "Taloq"
+    ],
+    "answer": "Buyrak"
+  },
+  {
+    "question": "Gipofizning orqa bo‘limi qaysi gormonni ajratadi?",
+    "options": [
+      "Oksitotsin",
+      "Somatotropin",
+      "Prolaktin",
+      "Tiroksin"
+    ],
+    "answer": "Oksitotsin"
+  },
+  {
+    "question": "Qon plazmasining asosiy qismi nima?",
+    "options": [
+      "Oqsillar",
+      "Suv",
+      "Lipidlar",
+      "Tuzlar"
+    ],
+    "answer": "Suv"
+  },
+  {
+    "question": "Ekologiyada “biotsenoz” tushunchasi nimani anglatadi?",
+    "options": [
+      "Faqat o‘simliklar yig‘indisi",
+      "Ma’lum hududdagi barcha tirik organizmlar yig‘indisi",
+      "Tuproq qatlamlari",
+      "Faqat hayvonlar"
+    ],
+    "answer": "Ma’lum hududdagi barcha tirik organizmlar yig‘indisi"
+  },
+  {
+    "question": "Evolyutsiyada “drift” qanday jarayon?",
+    "options": [
+      "Tabiiy tanlanish",
+      "Tasodifiy allel chastotasi o‘zgarishi",
+      "Mutatsiya",
+      "Gibridizatsiya"
+    ],
+    "answer": "Tasodifiy allel chastotasi o‘zgarishi"
+  },
+  {
+    "question": "Inson DNK’sida taxminan nechta gen mavjud?",
+    "options": [
+      "2000",
+      "20 000",
+      "200 000",
+      "2 mln"
+    ],
+    "answer": "20 000"
+  },
+  {
+    "question": "Hujayrada oqsillarni modifikatsiya va qadoqlash qaysi organoidda sodir bo‘ladi?",
+    "options": [
+      "Ribosoma",
+      "Golji apparati",
+      "Mitoxondriya",
+      "Lizosoma"
+    ],
+    "answer": "Golji apparati"
+  },
+  {
+    "question": "O‘simliklarda barg orqali gaz almashinuvi qaysi tuzilma orqali amalga oshadi?",
+    "options": [
+      "Ksilema",
+      "Stomalar",
+      "Floema",
+      "Lentalar"
+    ],
+    "answer": "Stomalar"
+  },
+  {
+    "question": "Qaysi hayvonlarda nafas olishda traxeya tizimi mavjud?",
+    "options": [
+      "Sutemizuvchilar",
+      "Hasarotlar",
+      "Baliqlar",
+      "Sudralib yuruvchilar"
+    ],
+    "answer": "Hasarotlar"
+  },
+  {
+    "question": "Yurak mushaklari qaysi turdagi mushak to‘qimasidan iborat?",
+    "options": [
+      "Silliq mushak",
+      "Chiziqli mushak",
+      "Yurak chiziqli mushak to‘qimasi",
+      "Aralash mushak"
+    ],
+    "answer": "Yurak chiziqli mushak to‘qimasi"
+  },
+  {
+    "question": "Sut bezlarining faoliyati qaysi gormon bilan boshqariladi?",
+    "options": [
+      "Prolaktin",
+      "Tiroksin",
+      "Kortizol",
+      "Adrenalin"
+    ],
+    "answer": "Prolaktin"
+  },
+  {
+    "question": "Ekotizimning “destruktorlari” kimlar hisoblanadi?",
+    "options": [
+      "Yashil o‘simliklar",
+      "Zamburug‘ va bakteriyalar",
+      "Yirtqich hayvonlar",
+      "Parazitlar"
+    ],
+    "answer": "Zamburug‘ va bakteriyalar"
+  },
+  {
+    "question": "Evolyutsiya jarayonida “mutatsiya” qanday rol o‘ynaydi?",
+    "options": [
+      "Seleksiya asosiy kuchi",
+      "Yangi irsiy material manbai",
+      "Har doim zararli",
+      "Faqat drift natijasi"
+    ],
+    "answer": "Yangi irsiy material manbai"
+  },
+  {
+    "question": "Biotexnologiyada “transgen organizm” deganda nima tushuniladi?",
+    "options": [
+      "Mutatsiyaga uchragan organizm",
+      "Genomi boshqa tur DNKsi bilan boyitilgan organizm",
+      "Faqat seleksiya orqali o‘zgargan organizm",
+      "Diploid organizm"
+    ],
+    "answer": "Genomi boshqa tur DNKsi bilan boyitilgan organizm"
+  },
+  {
+    "question": "Agar hujayrada ATP ishlab chiqarish to‘xtasa, birinchi navbatda qaysi jarayon to‘xtaydi?",
+    "options": [
+      "Na⁺/K⁺ nasosining ishlashi",
+      "Osmos",
+      "Diffuziya",
+      "Fagotsitoz"
+    ],
+    "answer": "Na⁺/K⁺ nasosining ishlashi"
+  },
+  {
+    "question": "Inson tanasida eng ko‘p uchraydigan oqsil qaysi?",
+    "options": [
+      "Gemoglobin",
+      "Kollagen",
+      "Insulin",
+      "Albumin"
+    ],
+    "answer": "Kollagen"
+  },
+  {
+    "question": "Oqsillar birlamchi tuzilishi nimaga bog‘liq?",
+    "options": [
+      "Aminokislotalar ketma-ketligiga",
+      "Vodorod bog‘lariga",
+      "Disulfid bog‘lariga",
+      "Uchlamchi spiral tuzilishiga"
+    ],
+    "answer": "Aminokislotalar ketma-ketligiga"
+  },
+  {
+    "question": "Gen injiniringida “reporter gen” qanday maqsadda ishlatiladi?",
+    "options": [
+      "Genlarni ko‘paytirish",
+      "Transformatsiya muvaffaqiyatini aniqlash",
+      "Mutatsiyani keltirish",
+      "Ferment faolligini pasaytirish"
+    ],
+    "answer": "Transformatsiya muvaffaqiyatini aniqlash"
+  },
+  {
+    "question": "Genetik kodning qaysi xususiyati to‘g‘ri emas?",
+    "options": [
+      "Degenerativdir (bir aminokislotani bir nechta kodon belgilaydi).",
+      "Universal emas, har bir turda o‘ziga xos.",
+      "Vergul (pauza) belgisi yo‘q.",
+      "Uchlik (triplet) xususiyatiga ega."
+    ],
+    "answer": "Universal emas, har bir turda o‘ziga xos."
+  },
+  {
+    "question": "Inson organizmida ATP sintezining eng katta qismi qayerda sodir bo‘ladi?",
+    "options": [
+      "Glikolizda sitoplazmada",
+      "Krebs siklida mitoxondriya matritsasida",
+      "Oksidlovchi fosforlanishda elektron tashuvchi zanjirda",
+      "Ribosomalarda oqsil sintezida"
+    ],
+    "answer": "Oksidlovchi fosforlanishda elektron tashuvchi zanjirda"
+  },
+  {
+    "question": "Agar ota-ona genotipi Aa × Aa bo‘lsa, avlodda retsessiv fenotip chiqish ehtimoli nechaga teng?",
+    "options": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/4"
+  },
+  {
+    "question": "Endoplazmatik to‘rning qo‘pol shakli vazifasi?",
+    "options": [
+      "Oqsil sintezi va transporti",
+      "Lipid sintezi",
+      "DNK replikatsiyasi",
+      "ATP sintezi"
+    ],
+    "answer": "Oqsil sintezi va transporti"
+  },
+  {
+    "question": "Quyidagi kasalliklardan qaysi biri autosom-retsessiv irsiyat turi bilan o‘tadi?",
+    "options": [
+      "Gemofiliya",
+      "Daltonizm",
+      "Fenilketonuriya",
+      "Gemofiliya B"
+    ],
+    "answer": "Fenilketonuriya"
+  },
+  {
+    "question": "Xloroplastlarda fotosintez jarayonida “Qalvin sikli” qayerda sodir bo‘ladi?",
+    "options": [
+      "Tilakoid membranasida",
+      "Tilakoid bo‘shlig‘ida",
+      "Stroma qismida",
+      "Grana plastinkasida"
+    ],
+    "answer": "Stroma qismida"
+  },
+  {
+    "question": "Nerv impulsini tez o‘tkazishda Ranvye tugunlarining roli qanday?",
+    "options": [
+      "Impulsni sekinlashtiradi",
+      "Tuzilishga ta’sir qilmaydi",
+      "Tuzilishida Na⁺ kanallari ko‘p bo‘lib, impuls “sakrab” o‘tadi",
+      "Faqat miya nervlarida uchraydi"
+    ],
+    "answer": "Tuzilishida Na⁺ kanallari ko‘p bo‘lib, impuls “sakrab” o‘tadi"
+  },
+  {
+    "question": "Evolyutsiyada “sinergetika” tushunchasi nimani anglatadi?",
+    "options": [
+      "Organizmlarning muvofiqlashgan rivojlanishi",
+      "Faqat mutatsiyalar yig‘indisi",
+      "Faqat tabiiy tanlanish",
+      "Turlarning yo‘q bo‘lib ketishi"
+    ],
+    "answer": "Organizmlarning muvofiqlashgan rivojlanishi"
+  },
+  {
+    "question": "Hujayrada oqsil sintezi qaysi organoidda sodir bo‘ladi?",
+    "options": [
+      "Mitoxondriya",
+      "Ribosoma",
+      "Lizosoma",
+      "Plastida"
+    ],
+    "answer": "Ribosoma"
+  },
+  {
+    "question": "Ekologiyada “biokapatsitet” tushunchasi nimani bildiradi?",
+    "options": [
+      "Turlar xilma-xilligi",
+      "Ekotizimning odam ta’siriga bardoshlilik darajasi",
+      "Populyatsiya zichligi",
+      "Tirik organizmlar soni"
+    ],
+    "answer": "Ekotizimning odam ta’siriga bardoshlilik darajasi"
+  },
+  {
+    "question": "Quyidagi xususiyatlardan qaysi biri DNK replikatsiyasiga xos emas?",
+    "options": [
+      "Semikonservativlik",
+      "Bidirectional (ikki tomonga ketishi)",
+      "RNA zanjirini bevosita sintez qilishi",
+      "Nukleotid qo‘shilishi DNK polimeraza orqali bo‘lishi"
+    ],
+    "answer": "RNA zanjirini bevosita sintez qilishi"
+  },
+  {
+    "question": "O‘simliklarda transpiratsiya asosan qayer orqali sodir bo‘ladi?",
+    "options": [
+      "Kutikula orqali",
+      "Stoma orqali",
+      "Ksilema orqali",
+      "Floema orqali"
+    ],
+    "answer": "Stoma orqali"
+  },
+  {
+    "question": "Quyidagi hayvonlardan qaysi biri protostomlar guruhiga kiradi?",
+    "options": [
+      "Sudralib yuruvchilar",
+      "Sutemizuvchilar",
+      "Hasarotlar",
+      "Xordalilar"
+    ],
+    "answer": "Hasarotlar"
+  },
+  {
+    "question": "Qaysi hujayra organoidi “apoptoz” (programmalashtirilgan o‘lim) jarayonida muhim rol o‘ynaydi?",
+    "options": [
+      "Lizosoma",
+      "Ribosoma",
+      "Mitoxondriya",
+      "Yadro"
+    ],
+    "answer": "Mitoxondriya"
+  },
+  {
+    "question": "Qon guruhi merosi qanday irsiylanadi?",
+    "options": [
+      "Oddiy dominant-retsessiv yo‘l bilan",
+      "Kodominantlik orqali",
+      "X-chromosoma orqali",
+      "Autosom-retsessiv"
+    ],
+    "answer": "Kodominantlik orqali"
+  },
+  {
+    "question": "Qaysi ferment laktazani glyukoza va galaktozga parchalashda ishtirok etadi?",
+    "options": [
+      "Amilaza",
+      "Laktaza",
+      "Lipaza",
+      "Peptidaza"
+    ],
+    "answer": "Laktaza"
+  },
+  {
+    "question": "Agar DNK fragmentida 20% adenin bo‘lsa, guanin foizi qancha bo‘ladi?",
+    "options": [
+      "20%",
+      "30%",
+      "40%",
+      "60%"
+    ],
+    "answer": "30%"
+  },
+  {
+    "question": "Telofaza I va Telofaza II o‘rtasidagi asosiy farq nimada?",
+    "options": [
+      "Birinchi bo‘linishda gomologik xromosomalar ajraladi, ikkinchisida esa xromatidlar.",
+      "Birinchida DNK replikatsiyasi sodir bo‘ladi, ikkinchisida sodir bo‘lmaydi.",
+      "Telofaza I haploid hujayra hosil qiladi, Telofaza II esa diploid.",
+      "Telofaza II da sitokinez bo‘lmaydi."
+    ],
+    "answer": "Birinchi bo‘linishda gomologik xromosomalar ajraladi, ikkinchisida esa xromatidlar."
+  },
+  {
+    "question": "Inson organizmida yurakning sinoatrial tuguni qanday vazifani bajaradi?",
+    "options": [
+      "Qonni chap qorinchadan chiqaradi",
+      "Elektr impulslarini hosil qiladi (tabiiy yurak ritm generatori)",
+      "Qon bosimini boshqaradi",
+      "Kapillyarlarning kengayishini nazorat qiladi"
+    ],
+    "answer": "Elektr impulslarini hosil qiladi (tabiiy yurak ritm generatori)"
+  },
+  {
+    "question": "Mendelning uchinchi qonuni (mustaqil kombinatsiyalanish) qaysi hollarda amal qilmaydi?",
+    "options": [
+      "Genlar turli xromosomalarda joylashgan bo‘lsa",
+      "Genlar bir xromosomada yaqin joylashgan bo‘lsa (linkaj)",
+      "Kodominantlik kuzatilsa",
+      "Mutatsiya bo‘lsa"
+    ],
+    "answer": "Genlar bir xromosomada yaqin joylashgan bo‘lsa (linkaj)"
+  },
+  {
+    "question": "Qaysi hayvonlarning qon aylanish tizimi ochiq turga mansub?",
+    "options": [
+      "Sutemizuvchilar",
+      "Qushlar",
+      "Hasarotlar",
+      "Sudralib yuruvchilar"
+    ],
+    "answer": "Hasarotlar"
+  },
+  {
+    "question": "Qaysi plastid kraxmal to‘playdi?",
+    "options": [
+      "Xloroplast",
+      "Leikoplast",
+      "Xromoplast",
+      "Proplastid"
+    ],
+    "answer": "Leikoplast"
+  },
+  {
+    "question": "Inson organizmida qaysi vitamin gemopoez jarayonida muhim ahamiyatga ega?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B₁₂",
+      "Vitamin C",
+      "Vitamin K"
+    ],
+    "answer": "Vitamin B₁₂"
+  },
+  {
+    "question": "Biogeotsenozda “producentlar” nima vazifani bajaradi?",
+    "options": [
+      "Organik moddalardan energiya oladi",
+      "Mineral moddalarni parchalaydi",
+      "Anorganik moddadan organik modda hosil qiladi",
+      "O‘lik qoldiqlarni yo‘q qiladi"
+    ],
+    "answer": "Anorganik moddadan organik modda hosil qiladi"
+  },
+  {
+    "question": "Qaysi jarayon oksidlovchi fosforlanish deb ataladi?",
+    "options": [
+      "Glikolizda glyukozaning parchalanishi",
+      "Krebs siklida NADH hosil bo‘lishi",
+      "Elektron tashuvchi zanjirda proton gradienti orqali ATP sintezi",
+      "Oqsil sintezi"
+    ],
+    "answer": "Elektron tashuvchi zanjirda proton gradienti orqali ATP sintezi"
+  },
+  {
+    "question": "Hayvonlarda embrional rivojlanishning qaysi bosqichida blastula hosil bo‘ladi?",
+    "options": [
+      "Urug‘lanishdan keyin bevosita",
+      "Bo‘linish (drobleniye) natijasida",
+      "Gastrulyatsiya paytida",
+      "Organogenez davrida"
+    ],
+    "answer": "Bo‘linish (drobleniye) natijasida"
+  },
+  {
+    "question": "Endokrin bezlardan qaysi biri “metabolizm tezligini” boshqaradi?",
+    "options": [
+      "Buyrak usti bezi",
+      "Qalqonsimon bez",
+      "Gipofiz",
+      "Timus"
+    ],
+    "answer": "Qalqonsimon bez"
+  },
+  {
+    "question": "Quyidagi organizmlardan qaysi biri gametofit avlodida hukmron?",
+    "options": [
+      "Qushqo‘nmas",
+      "Qarag‘ay",
+      "Qo‘ng‘ir suvo‘t (Bryophyta)",
+      "Bug‘doy"
+    ],
+    "answer": "Qo‘ng‘ir suvo‘t (Bryophyta)"
+  },
+  {
+    "question": "Nerv impulsining bir neyron aksonidan ikkinchisiga o‘tish joyi nima deb ataladi?",
+    "options": [
+      "Ranvye tuguni",
+      "Sinaps",
+      "Gangliya",
+      "Dendrit"
+    ],
+    "answer": "Sinaps"
+  },
+  {
+    "question": "Gen muvofiqlashuvining epistaz hodisasi nimani anglatadi?",
+    "options": [
+      "Bitta gen bir necha belgini nazorat qiladi",
+      "Bir belgi bir nechta genlar tomonidan nazorat qilinadi",
+      "Bir gen boshqa genning ta’sirini to‘sib qo‘yadi",
+      "Mutatsiya oqibatida fenotip o‘zgaradi"
+    ],
+    "answer": "Bir gen boshqa genning ta’sirini to‘sib qo‘yadi"
+  },
+  {
+    "question": "Zamburug‘lar qanday oziqlanadi?",
+    "options": [
+      "Fotosintez orqali",
+      "Geterotrof-parazitar yoki saprofit sifatida",
+      "Xemoavtotrof sifatida",
+      "Mixotroflar sifatida"
+    ],
+    "answer": "Geterotrof-parazitar yoki saprofit sifatida"
+  },
+  {
+    "question": "“Antikodon” qaysi RNK turida uchraydi?",
+    "options": [
+      "tRNK",
+      "mRNK",
+      "rRNK",
+      "snRNK"
+    ],
+    "answer": "tRNK"
+  },
+  {
+    "question": "Hayvonlar evolyutsiyasida “amniotlar” guruhiga qaysi sinflar kiradi?",
+    "options": [
+      "Baliqlar, ikki hayotli",
+      "Sudralib yuruvchilar, qushlar, sutemizuvchilar",
+      "Sudralib yuruvchilar va baliqlar",
+      "Sutemizuvchilar va hasharotlar"
+    ],
+    "answer": "Sudralib yuruvchilar, qushlar, sutemizuvchilar"
+  },
+  {
+    "question": "Biologik evolyutsiyada “mutatsion portlash” hodisasi nimani anglatadi?",
+    "options": [
+      "Turdagi mutatsiyalarning asta-sekin to‘planishi",
+      "Ko‘plab yangi turlar qisqa vaqt ichida hosil bo‘lishi",
+      "Faqat zararli mutatsiyalar",
+      "Genetik driftning natijasi"
+    ],
+    "answer": "Ko‘plab yangi turlar qisqa vaqt ichida hosil bo‘lishi"
+  },
+  {
+    "question": "Kraxmal molekulasi qanday shaklda saqlanadi?",
+    "options": [
+      "α-glyukozid bog‘lari bilan tarmoqlangan polisaxarid sifatida",
+      "β-glyukozid bog‘lari bilan tarmoqlanmagan polisaxarid sifatida",
+      "Monosaxarid ko‘rinishida",
+      "Lipid bilan kompleks holatda"
+    ],
+    "answer": "α-glyukozid bog‘lari bilan tarmoqlangan polisaxarid sifatida"
+  },
+  {
+    "question": "Inson ko‘zida ranglarni ajratishga mas’ul hujayralar?",
+    "options": [
+      "Tayoqchalar",
+      "Kolbachalar",
+      "Gangliya hujayralari",
+      "Bipolyar hujayralar"
+    ],
+    "answer": "Kolbachalar"
+  },
+  {
+    "question": "Qaysi jarayon glikolizga xos?",
+    "options": [
+      "Oksidlovchi fosforlanish",
+      "Piruvat hosil bo‘lishi",
+      "NADPH hosil bo‘lishi",
+      "Kraxmal sintezi"
+    ],
+    "answer": "Piruvat hosil bo‘lishi"
+  },
+  {
+    "question": "Qushlarning suyak tizimi qanday xususiyatga ega?",
+    "options": [
+      "Juda og‘ir va zich",
+      "Pnevmotizatsiyalangan (havo bo‘shliqlari bor)",
+      "Kaltsiy yo‘q",
+      "To‘liq xaftalidan iborat"
+    ],
+    "answer": "Pnevmotizatsiyalangan (havo bo‘shliqlari bor)"
+  },
+  {
+    "question": "Biologiyada “fluktuatsion variabilitet” nima?",
+    "options": [
+      "Mutatsiya natijasida fenotip o‘zgarishi",
+      "Atrof-muhit ta’siridan fenotipning kichik tebranishlari",
+      "Turlarning yangi genotip hosil qilishi",
+      "Sun’iy tanlanish natijasi"
+    ],
+    "answer": "Atrof-muhit ta’siridan fenotipning kichik tebranishlari"
+  },
+  {
+    "question": "DNK replikatsiyasi semikonservativ ekanini isbotlovchi tajriba kimga tegishli va u qanday asosiy kuzatuv berdi?",
+    "options": [
+      "Meselson va Stahl — yarim konservativ modelni qo‘llab-quvvatlovchi bir zanjirli nisbiy zichlik.",
+      "Hershey va Chase — DNK virulentlikni tashuvchi ekanini ko‘rsatdi.",
+      "Watson va Crick — DNK spiral tuzilishini aniqladi.",
+      "Avery va hamkasblari — DNK transformatsiyani tashuvchi ekanini aniqladi."
+    ],
+    "answer": "Meselson va Stahl — yarim konservativ modelni qo‘llab-quvvatlovchi bir zanjirli nisbiy zichlik."
+  },
+  {
+    "question": "Agar bir jinsiy xromosomada joylashgan dominant gen ota tarafdan kelib, boshqa gen ona tarafdan rezessiv bo‘lsa, va ular orasida rekombinatsiya chastotasi 10% bo‘lsa, bu genlar qanday holatda deb ataladi?",
+    "options": [
+      "To‘liq mustaqil",
+      "Qattiq linkaj (noqonuniy)",
+      "Obligatorik qo‘shilgan (completely linked)",
+      "Linkaj bilan bog‘liq, yaqin joylashgan (linked with 10 cM)"
+    ],
+    "answer": "Linkaj bilan bog‘liq, yaqin joylashgan (linked with 10 cM)"
+  },
+  {
+    "question": "PCR (polimeraza zanjir reaktsiyasi) ning annealing bosqichida nima sodir bo‘ladi?",
+    "options": [
+      "DNK zanjirlari ajraladi",
+      "Primers DNK shakliga komplementar holda bog‘lanadi",
+      "DNK polimeraza yangi zanjirni sintezlaydi",
+      "Nukleotidlar parchalanadi"
+    ],
+    "answer": "Primers DNK shakliga komplementar holda bog‘lanadi"
+  },
+  {
+    "question": "Hardy–Weinberg tenglamasiga ko‘ra, agar allel p = 0.7 bo‘lsa, heterozigot (2pq) nisbi qancha?",
+    "options": [
+      "0.42",
+      "0.21",
+      "0.49",
+      "0.09"
+    ],
+    "answer": "0.42"
+  },
+  {
+    "question": "Ribozomning peptidil (P) saytidagi vazifa qaysi?",
+    "options": [
+      "Aminoasil-tRNK ni yuklash",
+      "Polipeptid zanjirining uzayishi — peptid bog‘ hosil bo‘lishi",
+      "mRNK dekodlanishi boshlanishi",
+      "Ribozal RNA sintezi"
+    ],
+    "answer": "Polipeptid zanjirining uzayishi — peptid bog‘ hosil bo‘lishi"
+  },
+  {
+    "question": "Xromatin metilatsiyasi (DNA methylation) qaysi holat bilan bog‘liq emas?",
+    "options": [
+      "Gen ifodasining susayishi",
+      "Xromatin kondensatsiyasi (yoqilg‘an)",
+      "Transkripsiya faktorlari uchun ochiq kromatin yaratish",
+      "Epigenetik meros bo‘lishi"
+    ],
+    "answer": "Transkripsiya faktorlari uchun ochiq kromatin yaratish"
+  },
+  {
+    "question": "Agar ikki gen F va G orasidagi rekombinatsiya chastotasi 25 cM bo‘lsa, bu juftlik haqida nima deyish mumkin?",
+    "options": [
+      "Ular juda yaqin joylashgan",
+      "Ular butunlay mustaqil",
+      "Ular o‘rtacha masofada joylashgan (moderately linked)",
+      "Ular bir xromosomaning qarama-qarshi uchlarida"
+    ],
+    "answer": "Ular o‘rtacha masofada joylashgan (moderately linked)"
+  },
+  {
+    "question": "Krebs siklida har bir asetil-CoA uchun qancha NADH hosil bo‘ladi?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "3"
+  },
+  {
+    "question": "Mendel eksperimentlarida F2 avlodida ikkita mustaqil gen uchun fenotipik nisbat qanday bo‘ladi (agar ikkala ota homozigot va bir-biriga dominant bo‘lsa)?",
+    "options": [
+      "9:3:3:1",
+      "3:1",
+      "1:1",
+      "9:7"
+    ],
+    "answer": "9:3:3:1"
+  },
+  {
+    "question": "qPCR (kvantitativ PCR) ning asosiy printsipi nima?",
+    "options": [
+      "DNK ni faqat replikatsiya qilish",
+      "Maqsadli DNK miqdorini real vaqtda o‘lchash — flüoresans orqali miqdoriy baholash",
+      "RNK ni DNK ga o‘zgartirish",
+      "DNK sekvensiyasini aniqlash"
+    ],
+    "answer": "Maqsadli DNK miqdorini real vaqtda o‘lchash — flüoresans orqali miqdoriy baholash"
+  },
+  {
+    "question": "Hujayra siklining G1/S checkpointida asosiy nazoratchi protein qaysi?",
+    "options": [
+      "Cyclin B — Cdk1 kompleksi",
+      "p53 va p21 yo‘l bilan CDK faolligini to‘xtatish",
+      "Rb faollashtiruvchi E2F inhibisyonidan bo‘shaydi",
+      "Telomeraza faolligi oshadi"
+    ],
+    "answer": "p53 va p21 yo‘l bilan CDK faolligini to‘xtatish"
+  },
+  {
+    "question": "Xromosoma translokatsiyasi bilan bog‘liq xastalikka misol keltiring va uning mexanizmi qanday ishlaydi?",
+    "options": [
+      "Klinefelter sindromi — qo‘shimcha X xromosomasi",
+      "Kromosoma 9 va 22 translokatsiyasi (Phildelphia) — BCR-ABL onko-genning hosil bo‘lishi",
+      "Down sindromi — 21-triploidiya",
+      "Turner sindromi — X monosomiya"
+    ],
+    "answer": "Kromosoma 9 va 22 translokatsiyasi (Phildelphia) — BCR-ABL onko-genning hosil bo‘lishi"
+  },
+  {
+    "question": "Elektron tashuvchi zanjir (ETZ) da oksidlanish-qarshi reaksiyalar natijasida proton gradienti hosil bo‘ladi. Bu gradient ATP sintaz orqali qanday energiyaga aylanadi?",
+    "options": [
+      "Kimyoviy energiya (ATP) — cheklangan birikmada fosforlanish",
+      "Issiqlik energiyasi",
+      "Mexanik energiya",
+      "Yorug‘lik energiyasi"
+    ],
+    "answer": "Kimyoviy energiya (ATP) — cheklangan birikmada fosforlanish"
+  },
+  {
+    "question": "Inson mitoxondrial DNKsi qaysi meros orqali o‘tadi va nima sababdan?",
+    "options": [
+      "Paternal — spermiyada ko‘p mitoxondriya borligi uchun",
+      "Maternal — spermiyaning mitoxondriyalari odatda embriyodan chiqariladi yoki degradatsiyalanadi",
+      "Ikkala ota tomonidan teng ravishda",
+      "Somatik—faqat hujayra darajasida o‘tadi"
+    ],
+    "answer": "Maternal — spermiyaning mitoxondriyalari odatda embriyodan chiqariladi yoki degradatsiyalanadi"
+  },
+  {
+    "question": "Agar populyatsiyada allel A chastotasi 0.6 bo‘lsa va B allel 0.4 bo‘lsa, A ga mos homozigot (AA) va B ga mos homozigot (BB) nisblari qanday bo‘ladi (Hardy–Weinberg shartida)?",
+    "options": [
+      "AA 0.36; BB 0.16",
+      "AA 0.6; BB 0.4",
+      "AA 0.48; BB 0.32",
+      "AA 0.16; BB 0.36"
+    ],
+    "answer": "AA 0.36; BB 0.16"
+  },
+  {
+    "question": "Xloroplastlarda fotosistem II ning P680 markazi suvni oksidlab elektron beradi — bu jarayonning asosiy natijasi nima?",
+    "options": [
+      "O2 hosil bo‘lishi va proton gradienti uchun elektronlar",
+      "CO2 ning fiksatsiyasi",
+      "ATP ning darhol sintezi",
+      "NADPH ning oksidlanishi"
+    ],
+    "answer": "O2 hosil bo‘lishi va proton gradienti uchun elektronlar"
+  },
+  {
+    "question": "Epigenetik o‘zgarishlar qaysi hollarda avloddan avlodga o‘tishi mumkin?",
+    "options": [
+      "Hech qachon — faqat somatik hujayralarda qoladi",
+      "Agar germa-line hujayralarda yoki gametada epigenetik belgilanish bo‘lsa, meros bo‘lishi mumkin",
+      "Faqat DNK sekvensiyasi orqali",
+      "Faqat virus orqali uzatiladi"
+    ],
+    "answer": "Agar germa-line hujayralarda yoki gametada epigenetik belgilanish bo‘lsa, meros bo‘lishi mumkin"
+  },
+  {
+    "question": "Lizosomal fermentlarning yetishmovchiligi bilan namoyon bo‘lgan klassik kasallik guruhiga nima deyiladi?",
+    "options": [
+      "Oqsil sintezi kasalliklari",
+      "Lizosomal xastaliklar (masalan, Tay–Sachs)",
+      "Mitoxondrial xastaliklar",
+      "Hujayra devori kasalliklari"
+    ],
+    "answer": "Lizosomal xastaliklar (masalan, Tay–Sachs)"
+  },
+  {
+    "question": "Agar bir gen mutatsiyasi dominantsa va uning penetransiyasi 70% bo‘lsa, bu nimani anglatadi?",
+    "options": [
+      "Hamma mutatsiya olib kelgan genotip fenotip ko‘rsatadi",
+      "Genotipning 70% i fenotipni ko‘rsatadi, 30% esa ko‘rsatmaydi (no-to‘liq penetransiya)",
+      "Fenotip har doim o‘zgaruvchan (expressivity)",
+      "Penetransiya genetik driftni bildiradi"
+    ],
+    "answer": "Genotipning 70% i fenotipni ko‘rsatadi, 30% esa ko‘rsatmaydi (no-to‘liq penetransiya)"
+  },
+  {
+    "question": "Transkripsiyada RNK polimeraza II ning C-terminal domainini fosforlanishi nima uchun muhim?",
+    "options": [
+      "Translatsiyaga tayyorlovchi signal",
+      "mRNA ning protsesslanishi (kappa qo‘shilishi, 5′ cap, poli-A quyish) va elongatsiya uchun kerak",
+      "DNK replikatsiyasi boshlanishi",
+      "Ribozom shakllanishi"
+    ],
+    "answer": "mRNA ning protsesslanishi (kappa qo‘shilishi, 5′ cap, poli-A quyish) va elongatsiya uchun kerak"
+  },
+  {
+    "question": "Agar 3 ta allel (A1, A2, A3) mavjud bo‘lgan locusda Hardy–Weinberg holati bo‘lsa va allel chastotalari 0.5, 0.3, 0.2 bo‘lsa, A2A3 heterozigotining ehtimoli qancha?",
+    "options": [
+      "0.12",
+      "0.30",
+      "0.20",
+      "0.08"
+    ],
+    "answer": "0.12"
+  },
+  {
+    "question": "Restriktaza (restriction enzyme) DNKni qayerdan kesadi?",
+    "options": [
+      "Tasodifiy joylardan",
+      "Palindrom shaklidagi specifik sekanslardan",
+      "RNA ga bog‘liq joylardan",
+      "Faqat eukariot DNKdan"
+    ],
+    "answer": "Palindrom shaklidagi specifik sekanslardan"
+  },
+  {
+    "question": "Agar nukleotid ketma-ketligi 5′-ATG-3′ bo‘lsa, qaysi amino kislotani boshlovchi kodon belgilaydi (standart genetik kodga asosan)?",
+    "options": [
+      "Metionin (AUG mRNAda)",
+      "Triptofan",
+      "Serin",
+      "Fenilalanin"
+    ],
+    "answer": "Metionin (AUG mRNAda)"
+  },
+  {
+    "question": "Qaysi mexanizm gen ifodasini post-translatsion darajada tartibga soladi?",
+    "options": [
+      "Promoterning metilatsiyasi",
+      "mRNA splaysingi o‘zgartirilishi",
+      "Protein glikozillanishi yoki ubiquitinatsiya — protеin stabilitetini o‘zgartirish",
+      "DNK replikatsiyasi tezligi"
+    ],
+    "answer": "Protein glikozillanishi yoki ubiquitinatsiya — protеin stabilitetini o‘zgartirish"
+  },
+  {
+    "question": "Agar bitta autosomal gen homozigot rezessiv kasallikni keltirib chiqarsa va kasal odamning ota-onasi sog‘lom bo‘lsa, ota-onalarning genotiplari qanday bo‘lishi mumkin?",
+    "options": [
+      "Ikkalasi ham homozigot dominant",
+      "Ikkalasi ham homozigot rezessiv",
+      "Ikkalasi ham heterozigot tashuvchilar (Aa)",
+      "Biri heterozigot, biri homozigot dominant"
+    ],
+    "answer": "Ikkalasi ham heterozigot tashuvchilar (Aa)"
+  },
+  {
+    "question": "O‘simliklarda C4 fotosintez tizimi C3 dan qanday jihatdan samaraliroq bo‘ladi?",
+    "options": [
+      "Past karbonsizlantirish sharoitida (past CO2), yuqori harorat va quruq sharoitlarda karbonni samarali fiksatsiya qiladi — photorespiratsiyani kamaytiradi",
+      "Harorat past bo‘lganda samaraliroq",
+      "Torpagi kamotilmagan joylarda samaraliroq emas",
+      "Faqat tungi fotosintez qiladi"
+    ],
+    "answer": "Past karbonsizlantirish sharoitida (past CO2), yuqori harorat va quruq sharoitlarda karbonni samarali fiksatsiya qiladi — photorespiratsiyani kamaytiradi"
+  },
+  {
+    "question": "Intronlarning alternativ splaysingi qanday biologik xilma-xillikni keltirib chiqaradi?",
+    "options": [
+      "Bir gen turli polipeptid izomerlarini (isoformalar) hosil qiladi — funktsional diversifikatsiya",
+      "DNK ni o‘zgartiradi",
+      "Hujayra devorini mustahkamlaydi",
+      "Fotosintez tezligini oshiradi"
+    ],
+    "answer": "Bir gen turli polipeptid izomerlarini (isoformalar) hosil qiladi — funktsional diversifikatsiya"
+  },
+  {
+    "question": "Agar mitoz davomida shug‘ullangan hujayrada kinetoxorlar noto‘g‘ri ulanib qolsa, qaysi xatolik yuz beradi?",
+    "options": [
+      "Xromosoma soni ortadi (aneuploidiya) — noto‘g‘ri segregatsiya natijasida",
+      "DNK replikatsiyasi tezlashadi",
+      "Mitoxondriya soni oshadi",
+      "Fotosintez pasayadi"
+    ],
+    "answer": "Xromosoma soni ortadi (aneuploidiya) — noto‘g‘ri segregatsiya natijasida"
+  },
+  {
+    "question": "Immuntipikada T-hujayralarni CD4+ va CD8+ turlarga qanday ajratadi? Ularning asosiy vazifalari nima?",
+    "options": [
+      "CD4+ helper T-lar — immun javobni boshqaradi; CD8+ cytotoksik — infeksiyalangan hujayralarni o‘ldiradi",
+      "CD4+ — fagotsitoz; CD8+ — antitanani ishlab chiqaradi",
+      "Ikkalasi ham faqat gormon ishlab chiqaradi",
+      "CD4+ — qon bosimini nazorat qiladi; CD8+ — qaytaradi"
+    ],
+    "answer": "CD4+ helper T-lar — immun javobni boshqaradi; CD8+ cytotoksik — infeksiyalangan hujayralarni o‘ldiradi"
+  },
+  {
+    "question": "Populyatsiyada genetic drift nima olib kelishi mumkin — ayniqsa kichik populyatsiyada?",
+    "options": [
+      "Allel chastotalarining tasodifiy o‘zgarishi, ba’zan noyob allellarning yo‘qolishi yoki aylanib ketishi — genetik xilma-xillik kamayishi mumkin",
+      "Allel chastotalari doim stabil qoladi",
+      "Mutatsiyalar tezlashadi",
+      "Tabiiy tanlanish hamisha güclanadi"
+    ],
+    "answer": "Allel chastotalarining tasodifiy o‘zgarishi, ba’zan noyob allellarning yo‘qolishi yoki aylanib ketishi — genetik xilma-xillik kamayishi mumkin"
+  },
+  {
+    "question": "Qaysi ferment mRNA 5′-cap qo‘yilishiga bevosita aloqador?",
+    "options": [
+      "Guanoziltransferaza (capping enzyme) — 5′ cap qo‘yadi",
+      "Poli-A polimeraza",
+      "RNase",
+      "Ligaza"
+    ],
+    "answer": "Guanoziltransferaza (capping enzyme) — 5′ cap qo‘yadi"
+  },
+  {
+    "question": "Agar siz tekshirmoqchi bo‘lgan populyatsiyada homozigot rezessiv kasallik chastotasi 0.01 bo‘lsa (q^2 = 0.01), allel chastotasi q nechiga teng va carrier (heterozigot) chastotasi qancha bo‘ladi?",
+    "options": [
+      "q = 0.1; carrier = 2pq = 2 * 0.9 * 0.1 = 0.18",
+      "q = 0.01; carrier = 0.02",
+      "q = 0.1; carrier = 0.01",
+      "q = 0.01; carrier = 0.99"
+    ],
+    "answer": "q = 0.1; carrier = 2pq = 2 * 0.9 * 0.1 = 0.18"
+  },
+  {
+    "question": "O‘simliklarda floema qanday moddalarni tashiydi?",
+    "options": [
+      "Suv va minerallarni ildizdan barglarga",
+      "Assimilyatlar (sakkarlar va organik moddalar) — manba’dan talabga qarab tarqatish",
+      "Oksigenni butun tanaga tarqatish",
+      "Azotni faqat barchaga tarqatadi"
+    ],
+    "answer": "Assimilyatlar (sakkarlar va organik moddalar) — manba’dan talabga qarab tarqatish"
+  },
+  {
+    "question": "Qaysi jarayon proton-motive kuchga (pmf) asoslanib sodir bo‘ladi?",
+    "options": [
+      "ATP sintezi ETZ orqali",
+      "Glyukoneogenez",
+      "mRNA ning splaysingi",
+      "DNK polimerazaning boshlanishi"
+    ],
+    "answer": "ATP sintezi ETZ orqali"
+  },
+  {
+    "question": "Agar bakteriyada genetik transformatsiya sodir bo‘lsa, u qanday natijaga olib kelishi mumkin?",
+    "options": [
+      "DNK ni o‘zgartirish orqali yangi genlarni qabul qilish — yangi fenotiplar paydo bo‘lishi mumkin (masalan, antibiotikka chidamlilik)",
+      "Hujayra devorini yo‘qotish",
+      "Fotosintez boshlanishi",
+      "Mitoxondrial DNK o‘zgarmaydi"
+    ],
+    "answer": "DNK ni o‘zgartirish orqali yangi genlarni qabul qilish — yangi fenotiplar paydo bo‘lishi mumkin (masalan, antibiotikka chidamlilik)"
+  },
+  {
+    "question": "Qaysi biologik metod gen ekspressiyasini butun genomi bo‘yicha kvantitativ o‘lchash imkonini beradi (bulk)?",
+    "options": [
+      "Western blot",
+      "Microarray yoki RNA-Seq (transkriptomika)",
+      "PCR oddiy",
+      "Karyotip qilish"
+    ],
+    "answer": "Microarray yoki RNA-Seq (transkriptomika)"
+  },
+  {
+    "question": "Agar ikki allel orasida kodominantlik mavjud bo‘lsa (masalan, ABO sistema), heterozigot fenotip qanday bo‘ladi?",
+    "options": [
+      "Ikkala allel ham fenotipda teng ishtirok etadi (har ikkalik ko‘rinish mavjud)",
+      "Faqat dominant chiqadi",
+      "Faqat retsessiv chiqadi",
+      "Hech qanday ifoda bo‘lmaydi"
+    ],
+    "answer": "Ikkala allel ham fenotipda teng ishtirok etadi (har ikkalik ko‘rinish mavjud)"
+  },
+  {
+    "question": "Hayvonlarning auksotrof va prototrof taqsimoti nimani anglatadi (mikrobiologik kontekstda)?",
+    "options": [
+      "Auksotrof organizm o‘sishini uchun tashqi manbalardan maxsus ozuqa talab qiladi; prototrof esa oddiy muhitda o‘sadi",
+      "Auksotrof fotosintez qiladi; prototrof — qilmaydi",
+      "Ikkalasi ham parazit",
+      "Faqat bittasi suvda yashaydi"
+    ],
+    "answer": "Auksotrof organizm o‘sishini uchun tashqi manbalardan maxsus ozuqa talab qiladi; prototrof esa oddiy muhitda o‘sadi"
+  },
+  {
+    "question": "Qaysi jarayon mezofill hujayralarida CO2 ni samarali fiksatsiyalash uchun C4 o‘simliklarda boshlang‘ich karbonatlashni amalga oshiradi?",
+    "options": [
+      "PEP karboksilaza orqali — oksaloatsil kislotani hosil qiladi",
+      "RuBisCO orqali bevosita CO2 fiksatsiya",
+      "Nitrogenazon orqali azot fiksatsiya",
+      "NADPH oksidaz orqali"
+    ],
+    "answer": "PEP karboksilaza orqali — oksaloatsil kislotani hosil qiladi"
+  },
+  {
+    "question": "Agar siz karyotipda 47,XX,+21 ko‘rsangiz, bu qanday holatni anglatadi va qanday fenotipik xususiyatlar kutish mumkin?",
+    "options": [
+      "Turner sindromi — Qizlarda X monosomiya",
+      "Down sindromi (trisomiya 21) — xususiy yuz tuzilishi, intellektual kechikish, yurak nuqsonlari ehtimoli",
+      "Klinefelter sindromi — 47,XXY",
+      "Normal karyotip"
+    ],
+    "answer": "Down sindromi (trisomiya 21) — xususiy yuz tuzilishi, intellektual kechikish, yurak nuqsonlari ehtimoli"
+  },
+  {
+    "question": "Qaysi mexanizm bilan telomeraza faoliyati hujayra qarishini sekinlashtirishi mumkin?",
+    "options": [
+      "Telomeraza telomerlarni qisqartiradi",
+      "Telomeraza telomerlarni uzaytiradi — somatik hujayralarda cheklangan bo‘lib, immortalizatsiya (boshqa so‘z bilan: ba’zi saraton hujayralarida telomeraza yuqori) bilan bog‘liq",
+      "Telomeraza DNK ni parchalaydi",
+      "Telomeraza oksidlanishni kuchaytiradi"
+    ],
+    "answer": "Telomeraza telomerlarni uzaytiradi — somatik hujayralarda cheklangan bo‘lib, immortalizatsiya (boshqa so‘z bilan: ba’zi saraton hujayralarida telomeraza yuqori) bilan bog‘liq"
+  },
+  {
+    "question": "Qanday qilib qahramon (founder effect) populyatsiyaga ta’sir qiladi?",
+    "options": [
+      "Yangi populyatsiya kichik namunadan tashkil topgach, allel chastotalari tasodifiy yo‘naltiriladi va genetik xilma-xillik kamayishi mumkin",
+      "Har doim allel chastotalari ortadi",
+      "Mutatsiya chastotasi pasayadi",
+      "Tabiiy tanlanish tezlashadi"
+    ],
+    "answer": "Yangi populyatsiya kichik namunadan tashkil topgach, allel chastotalari tasodifiy yo‘naltiriladi va genetik xilma-xillik kamayishi mumkin"
+  },
+  {
+    "question": "Heterozigot ustunlik (heterozygote advantage) qaysi holatga misol bo‘lishi mumkin?",
+    "options": [
+      "Sickle-cell alleli (HbS) uchun heterozigotlar malyariyaga nisbatan ba’zi himoyaga ega; homozigot HbS esa kasallikka olib keladi",
+      "Har doim homozigot dominant yaxshiroq",
+      "Faqat retsessiv allellar yaxshiroq",
+      "Genetik drift natijasida yuz beradi"
+    ],
+    "answer": "Sickle-cell alleli (HbS) uchun heterozigotlar malyariyaga nisbatan ba’zi himoyaga ega; homozigot HbS esa kasallikka olib keladi"
+  },
+  {
+    "question": "O‘simliklarda aksessorik pigmentlar (karotenoidlar) nimani bajaradi?",
+    "options": [
+      "Yorug‘likni yutish diapazonini kengaytirish va antioksidant himoya — fotosintez samaradorligini oshirish va fotozo‘riqishni kamaytirish",
+      "Faqat suvni tashish",
+      "DNK replikatsiyasini boshqarish",
+      "Azotni fiksatsiyalash"
+    ],
+    "answer": "Yorug‘likni yutish diapazonini kengaytirish va antioksidant himoya — fotosintez samaradorligini oshirish va fotozo‘riqishni kamaytirish"
+  },
+  {
+    "question": "Qaysi holatda genetika bo‘yicha poligenik meros (quantitative trait) kuzatiladi?",
+    "options": [
+      "Bir gen bitta fenotipni boshqaradi",
+      "Ko‘plab genlar birgalikda ta’sir qilib, fenotipni doimiy diapazonda beradi (masalan, odam bo‘yi)",
+      "Faqat atrof-muhit belgilaydi",
+      "Hech qachon meros bo‘lmaydi"
+    ],
+    "answer": "Ko‘plab genlar birgalikda ta’sir qilib, fenotipni doimiy diapazonda beradi (masalan, odam bo‘yi)"
+  },
+  {
+    "question": "Agar mRNA da stop kodon UGA bo‘lsa, qaysi jarayonni to‘xtatadi va nima sodir bo‘ladi?",
+    "options": [
+      "Initiatsiya — yangi zanjir boshlanadi",
+      "Termination — polipeptid sintezi tugaydi; release factor ribosomaga bog‘lanadi va polipeptid ozod qilinadi",
+      "Elongatsiya — uzayadi",
+      "Splicing — intronlar chiqariladi"
+    ],
+    "answer": "Termination — polipeptid sintezi tugaydi; release factor ribosomaga bog‘lanadi va polipeptid ozod qilinadi"
+  },
+  {
+    "question": "Ekologiyada “niche” tushunchasi nimani bildiradi?",
+    "options": [
+      "Turlarning yashash joyi va ularning muhit bilan o‘zaro aloqalari — resurslar, hayot tarzi va ekologik roli (ekologik niş)",
+      "Faqat yashash joyi (habitat)",
+      "Populyatsiyaning genetik tuzilishi",
+      "Faqat oziqlanish turi"
+    ],
+    "answer": "Turlarning yashash joyi va ularning muhit bilan o‘zaro aloqalari — resurslar, hayot tarzi va ekologik roli (ekologik niş)"
+  },
+  {
+    "question": "Agar siz mutatsiyaning silent (titin) turini topmoqchi bo‘lsangiz, u qanday o‘zgarishni anglatadi?",
+    "options": [
+      "Aminokislota o‘zgarmaydi — kodon o‘zgaradi, lekin xuddi shu aminokislota kodlanadi (degenerativ genetik kod tufayli)",
+      "Aminokislota oʻzgarishi natijasida funktsiya yoʻqoladi",
+      "Kadr o‘zgarmaydi (frameshift)",
+      "Xromosoma yo‘qoladi"
+    ],
+    "answer": "Aminokislota o‘zgarmaydi — kodon o‘zgaradi, lekin xuddi shu aminokislota kodlanadi (degenerativ genetik kod tufayli)"
+  },
+  {
+    "question": "Qaysi eksperimental yondashuv orqali siz genlar orasidagi funksional bog‘liqlikni (epistasis) aniqlashingiz mumkin?",
+    "options": [
+      "Ikkita genni alohida va birgalikda mutatsiyaga uchratib fenotipik effektlarni taqqoslash (double-mutant analysis)",
+      "Faqat bitta genni tahlil qilish",
+      "DNK zanjirini bo‘shatish",
+      "Fotosintez tezligini o‘lchash faqat"
+    ],
+    "answer": "Ikkita genni alohida va birgalikda mutatsiyaga uchratib fenotipik effektlarni taqqoslash (double-mutant analysis)"
+  },
+  {
+    "question": "DNK polimeraza III prokaryotlarda qanday vazifani bajaradi?",
+    "options": [
+      "Transkripsiyani boshlash",
+      "RNK primer sintez qilish",
+      "DNK replikatsiyasi davom ettirish",
+      "Mutatsiyani tuzatish"
+    ],
+    "answer": "DNK replikatsiyasi davom ettirish"
+  },
+  {
+    "question": "Hujayrada ribosomalar qaysi jarayon uchun mas’ul?",
+    "options": [
+      "Transkripsiya",
+      "Translyatsiya",
+      "Replikatsiya",
+      "Mutatsiya"
+    ],
+    "answer": "Translyatsiya"
+  },
+  {
+    "question": "Meiosis I da qanday hodisa genetik xilma-xillikni ta’minlaydi?",
+    "options": [
+      "Crossing-over",
+      "Sitokinez",
+      "DNK replikatsiyasi",
+      "Hujayra membranasining sintezi"
+    ],
+    "answer": "Crossing-over"
+  },
+  {
+    "question": "O‘simlik bargidagi palisada parenxima hujayralarining asosiy funksiyasi nima?",
+    "options": [
+      "Suv saqlash",
+      "Fotosintez",
+      "Gaz almashinuvi",
+      "Zaxira modda to‘plash"
+    ],
+    "answer": "Fotosintez"
+  },
+  {
+    "question": "ATP molekulasida energiya asosan qayerda saqlanadi?",
+    "options": [
+      "Ribozada",
+      "Adenin qismida",
+      "Fosfat bog‘larida",
+      "Gidrogen aloqalarida"
+    ],
+    "answer": "Fosfat bog‘larida"
+  },
+  {
+    "question": "Qaysi hayvonlar gruppasida yopiq qon aylanish tizimi rivojlangan?",
+    "options": [
+      "Mollyuskalar (midiyalar)",
+      "Annelidalar (qurtlar)",
+      "Umurtqalilar",
+      "Protozoa"
+    ],
+    "answer": "Umurtqalilar"
+  },
+  {
+    "question": "Gemoglobin tarkibida nechta temir atomi mavjud?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": "4"
+  },
+  {
+    "question": "Darvin evolyutsiya nazariyasiga ko‘ra tabiiy tanlanish nima?",
+    "options": [
+      "Organizmning o‘zgarishi",
+      "Muhitga moslashgan shakllarning saqlanishi",
+      "Mutatsiyalar yig‘ilishi",
+      "Tasodifiy juftlashuv"
+    ],
+    "answer": "Muhitga moslashgan shakllarning saqlanishi"
+  },
+  {
+    "question": "O‘simliklarda fotofosforlanish jarayoni qayerda sodir bo‘ladi?",
+    "options": [
+      "Xloroplast stroma",
+      "Tilakoid membranasida",
+      "Mitoxondriya matriksida",
+      "Ribosomada"
+    ],
+    "answer": "Tilakoid membranasida"
+  },
+  {
+    "question": "Mutatsiyaga eng ko‘p moyil bo‘lgan DNK bo‘lagi nima deyiladi?",
+    "options": [
+      "Mutagen",
+      "Mutatsion issiq nuqta",
+      "Genom",
+      "Kodon"
+    ],
+    "answer": "Mutatsion issiq nuqta"
+  },
+  {
+    "question": "Nerv impulsini uzatishda miyelin qoplamaning roli nima?",
+    "options": [
+      "Ionlarning erkin diffuziyasini ta’minlash",
+      "Impulsni sekinlashtirish",
+      "Impuls o‘tishini tezlashtirish",
+      "Sinapsda mediator chiqarish"
+    ],
+    "answer": "Impuls o‘tishini tezlashtirish"
+  },
+  {
+    "question": "DNKning komplementarlik qoidasi kim tomonidan kashf etilgan?",
+    "options": [
+      "Watson va Crick",
+      "Chargaff",
+      "Mendel",
+      "Darwin"
+    ],
+    "answer": "Chargaff"
+  },
+  {
+    "question": "Qaysi organizmlar obligat anaerob hisoblanadi?",
+    "options": [
+      "Odam",
+      "Sut kislotasi bakteriyalari",
+      "Ko‘k-yashil suvo‘tlar",
+      "Parameciya"
+    ],
+    "answer": "Sut kislotasi bakteriyalari"
+  },
+  {
+    "question": "Odamda yurak qaysi fazada qon bilan to‘la bo‘ladi?",
+    "options": [
+      "Diastola",
+      "Sistolaning boshlanishi",
+      "Yurak urishining o‘rtasi",
+      "Kapillyar almashinuvi"
+    ],
+    "answer": "Diastola"
+  },
+  {
+    "question": "Transkripsiyada RNK polimeraza qaysi yo‘nalishda nukleotidlarni qo‘shadi?",
+    "options": [
+      "3’ → 5’",
+      "5’ → 3’",
+      "Har ikki tomonda",
+      "Tasodifiy"
+    ],
+    "answer": "5’ → 3’"
+  },
+  {
+    "question": "O‘simlik ildizining qaysi zonasi faol bo‘linish zonasi hisoblanadi?",
+    "options": [
+      "So‘rish zonasi",
+      "O‘sish zonasi",
+      "Meristema zonasi",
+      "Differensiallanish zonasi"
+    ],
+    "answer": "Meristema zonasi"
+  },
+  {
+    "question": "Inson qonida eng ko‘p uchraydigan leykotsit turi qaysi?",
+    "options": [
+      "Limfotsit",
+      "Eozinofil",
+      "Neutrofil",
+      "Bazofil"
+    ],
+    "answer": "Neutrofil"
+  },
+  {
+    "question": "Lizin va arginin qaysi turdagi aminokislotalarga kiradi?",
+    "options": [
+      "Neytral",
+      "Kislotali",
+      "Asosli",
+      "Aromatik"
+    ],
+    "answer": "Asosli"
+  },
+  {
+    "question": "Qaysi jarayon kislorod ishtirokida sodir bo‘ladi?",
+    "options": [
+      "Glikoliz",
+      "Spirtli fermentatsiya",
+      "Krebs sikli",
+      "Sut kislotasi fermentatsiyasi"
+    ],
+    "answer": "Krebs sikli"
+  },
+  {
+    "question": "Odam miyasida nafas olish markazi qayerda joylashgan?",
+    "options": [
+      "Orqa miya",
+      "Oraliq miya",
+      "Uzunchoq miya",
+      "Orqa bosh miya"
+    ],
+    "answer": "Uzunchoq miya"
+  },
+  {
+    "question": "Agar DNK fragmentida 30% adenin mavjud bo‘lsa, sitozinning foizi qancha bo‘ladi?",
+    "options": [
+      "20%",
+      "30%",
+      "40%",
+      "70%"
+    ],
+    "answer": "20%"
+  },
+  {
+    "question": "Mitoxondriyaning ichki membranasida qaysi struktura mavjud?",
+    "options": [
+      "Tilakoid",
+      "Krista",
+      "Nukleoid",
+      "Ribosoma"
+    ],
+    "answer": "Krista"
+  },
+  {
+    "question": "Qaysi genetik kasallik X-xromosomaga bog‘liq?",
+    "options": [
+      "Albinizm",
+      "Gemofiliya",
+      "Daun sindromi",
+      "Fenilketonuriya"
+    ],
+    "answer": "Gemofiliya"
+  },
+  {
+    "question": "O‘simliklarda yopiq urug‘lilarning asosiy farqi nima?",
+    "options": [
+      "Urug‘ ochiq holda joylashadi",
+      "Urug‘ meva ichida rivojlanadi",
+      "Urug‘siz ko‘payadi",
+      "Spora orqali tarqaladi"
+    ],
+    "answer": "Urug‘ meva ichida rivojlanadi"
+  },
+  {
+    "question": "Qaysi hayvonlarda yurak 3 kamerali?",
+    "options": [
+      "Sutemizuvchilar",
+      "Sudralib yuruvchilar",
+      "Qushlar",
+      "Baliqlar"
+    ],
+    "answer": "Sudralib yuruvchilar"
+  },
+  {
+    "question": "Inson organizmida qaysi vitamin quyosh nuri ta’sirida sintezlanadi?",
+    "options": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": "D"
+  },
+  {
+    "question": "Qaysi hujayra organoidi faqat hayvon hujayralarida uchraydi?",
+    "options": [
+      "Xloroplast",
+      "Sentriol",
+      "Mitoxondriya",
+      "Ribosoma"
+    ],
+    "answer": "Sentriol"
+  },
+  {
+    "question": "DNKdagi nukleotidlarning ketma-ketligi qanday nomlanadi?",
+    "options": [
+      "Antikodon",
+      "Genetik kod",
+      "Sekvensiya",
+      "Lokus"
+    ],
+    "answer": "Sekvensiya"
+  },
+  {
+    "question": "Qaysi ekologik guruh suv yetishmovchiligi sharoitida yashaydi?",
+    "options": [
+      "Gigrofitlar",
+      "Kserofitlar",
+      "Mezofitlar",
+      "Psammofitlar"
+    ],
+    "answer": "Kserofitlar"
+  },
+  {
+    "question": "Darvinizmga qarshi “orttirilgan belgilar meros bo‘ladi” degan nazariya kimga tegishli?",
+    "options": [
+      "Mendel",
+      "Lamark",
+      "Uotson",
+      "Hekkel"
+    ],
+    "answer": "Lamark"
+  },
+  {
+    "question": "Antitelo (immunoglobulin) qaysi oqsil turiga kiradi?",
+    "options": [
+      "Strukturaviy",
+      "Fermentativ",
+      "Himoya oqsili",
+      "Transport oqsili"
+    ],
+    "answer": "Himoya oqsili"
+  },
+  {
+    "question": "Mitoxondriya qanday kelib chiqqan deb hisoblanadi?",
+    "options": [
+      "Simbiogenez nazariyasi bo‘yicha bakteriyalardan",
+      "Nukleotid mutatsiyasidan",
+      "Ribosomadan ajralgan",
+      "Endoplazmatik to‘rdan hosil bo‘lgan"
+    ],
+    "answer": "Simbiogenez nazariyasi bo‘yicha bakteriyalardan"
+  },
+  {
+    "question": "Qaysi qon hujayrasi allergik reaksiyada asosiy rol o‘ynaydi?",
+    "options": [
+      "Neutrofil",
+      "Bazofil",
+      "Eozinofil",
+      "T-limfotsit"
+    ],
+    "answer": "Bazofil"
+  },
+  {
+    "question": "Translyatsiya jarayonida birinchi aminokislota sifatida qaysi aminokislota qo‘shiladi (prokaryotlarda)?",
+    "options": [
+      "Glitsin",
+      "Metionin (formil-metionin)",
+      "Lizin",
+      "Alanin"
+    ],
+    "answer": "Metionin (formil-metionin)"
+  },
+  {
+    "question": "Inson organizmida qaysi bez “stress gormoni” kortizolni ishlab chiqaradi?",
+    "options": [
+      "Qalqonsimon bez",
+      "Buyrak usti bezi",
+      "Gipofiz",
+      "Epifiz"
+    ],
+    "answer": "Buyrak usti bezi"
+  },
+  {
+    "question": "O‘simliklarda modda tashuvchi asosiy to‘qimalar qaysilar?",
+    "options": [
+      "Ksilema va floema",
+      "Epidermis va periderma",
+      "Kollenkima va sklerenkima",
+      "Parenxima va kambiy"
+    ],
+    "answer": "Ksilema va floema"
+  },
+  {
+    "question": "Evolyutsion biologiyada konvergensiya nimani bildiradi?",
+    "options": [
+      "Bir xil kelib chiqishga ega organlarning turlicha rivojlanishi",
+      "Turli kelib chiqishga ega organizmlarda o‘xshash belgilar paydo bo‘lishi",
+      "Oraliq shakllarning saqlanishi",
+      "Fossillarning yo‘qolishi"
+    ],
+    "answer": "Turli kelib chiqishga ega organizmlarda o‘xshash belgilar paydo bo‘lishi"
+  },
+  {
+    "question": "Hayvonlarda jigar qaysi asosiy funksiyani bajaradi?",
+    "options": [
+      "Qon ishlab chiqaradi",
+      "Oqsil sintez qiladi, zaharlovchi moddalarni zararsizlantiradi",
+      "Kislorod tashiydi",
+      "Nerv impulsini boshqaradi"
+    ],
+    "answer": "Oqsil sintez qiladi, zaharlovchi moddalarni zararsizlantiradi"
+  },
+  {
+    "question": "Qaysi jarayon biosferada uglerod aylanishini ta’minlaydi?",
+    "options": [
+      "Fotosintez va nafas olish",
+      "Mutatsiya va rekombinatsiya",
+      "Yomg‘ir va shamol",
+      "Qon aylanishi"
+    ],
+    "answer": "Fotosintez va nafas olish"
+  },
+  {
+    "question": "DNK replikatsiyasida okazaki fragmentlari qaysi ipda hosil bo‘ladi?",
+    "options": [
+      "Yetakchi ipda",
+      "Orqada qoluvchi ipda",
+      "Har ikkala ipda",
+      "RNK ipida"
+    ],
+    "answer": "Orqada qoluvchi ipda"
+  },
+  {
+    "question": "Nukleosoma qanday tuzilmadan tashkil topgan?",
+    "options": [
+      "DNK va histon oqsillari",
+      "DNK va RNK",
+      "DNK va lipidlardan",
+      "RNK va fermentlardan"
+    ],
+    "answer": "DNK va histon oqsillari"
+  },
+  {
+    "question": "Mitozning qaysi bosqichida xromosomalarning metafaza plastinkasida joylashishi kuzatiladi?",
+    "options": [
+      "Profaza",
+      "Metafaza",
+      "Anafaza",
+      "Telofaza"
+    ],
+    "answer": "Metafaza"
+  },
+  {
+    "question": "Fotosintezning qorong‘i fazasi qaysi sikl orqali amalga oshadi?",
+    "options": [
+      "Krebs sikli",
+      "Kalvin sikli",
+      "Glikoliz",
+      "Hatch–Slack sikli"
+    ],
+    "answer": "Kalvin sikli"
+  },
+  {
+    "question": "Hayvonlarda embrional rivojlanishning blastula bosqichida nima hosil bo‘ladi?",
+    "options": [
+      "Uchta germinativ qatlam",
+      "Bo‘shliq (blastotsel)",
+      "Neyral plastinka",
+      "Notokorda"
+    ],
+    "answer": "Bo‘shliq (blastotsel)"
+  },
+  {
+    "question": "Xloroplastning tilakoid membranasida joylashgan pigment qanday?",
+    "options": [
+      "Xlorofill-a",
+      "Karotin",
+      "Antosianin",
+      "Fitoxrom"
+    ],
+    "answer": "Xlorofill-a"
+  },
+  {
+    "question": "DNKdagi mutatsiyani tuzatishda “ekstsizion reparatsiya” qanday ishlaydi?",
+    "options": [
+      "Butun xromosoma almashtiriladi",
+      "Zararli nukleotid kesilib olib tashlanadi",
+      "RNK orqali almashtiriladi",
+      "Mutatsiya faqat translatsiyada bartaraf qilinadi"
+    ],
+    "answer": "Zararli nukleotid kesilib olib tashlanadi"
+  },
+  {
+    "question": "Sutemizuvchilarda jinsni belgilovchi asosiy gen qaysi?",
+    "options": [
+      "SRY geni",
+      "XO geni",
+      "XOZ geni",
+      "HBA geni"
+    ],
+    "answer": "SRY geni"
+  },
+  {
+    "question": "O‘simliklarning qaysi tipida urug‘ ochiq holda rivojlanadi?",
+    "options": [
+      "Gulli o‘simliklarda",
+      "Angiospermlarda",
+      "Gymnospermlarda",
+      "Bryofitlarda"
+    ],
+    "answer": "Gymnospermlarda"
+  },
+  {
+    "question": "Ekologiyada “biogeotsenoz” tushunchasi nimani bildiradi?",
+    "options": [
+      "Faqat populyatsiyalar to‘plami",
+      "O‘simlik va hayvonlarning yig‘indisi",
+      "Organik va noorganik muhit bilan birgalikdagi majmua",
+      "Faqat tuproq va iqlim majmuasi"
+    ],
+    "answer": "Organik va noorganik muhit bilan birgalikdagi majmua"
+  },
+  {
+    "question": "Inson gemoglobini nechta zanjirdan iborat?",
+    "options": [
+      "2 alfa + 2 beta",
+      "4 alfa",
+      "4 beta",
+      "1 alfa + 3 beta"
+    ],
+    "answer": "2 alfa + 2 beta"
+  },
+  {
+    "question": "O‘simliklarda suvsizlikka chidamli to‘qimalar qaysi?",
+    "options": [
+      "Kollenkima",
+      "Sklerenkima",
+      "Floema",
+      "Ksilema"
+    ],
+    "answer": "Sklerenkima"
+  },
+  {
+    "question": "DNKning yarim konservativ replikatsiya modeli kim tomonidan isbotlangan?",
+    "options": [
+      "Watson va Crick",
+      "Meselson va Stahl",
+      "Mendel",
+      "Franklin"
+    ],
+    "answer": "Meselson va Stahl"
+  },
+  {
+    "question": "Qaysi hujayra organoidi “hujayra oshxonasi” deb ataladi?",
+    "options": [
+      "Lizosoma",
+      "Ribosoma",
+      "Mitoxondriya",
+      "Golji apparati"
+    ],
+    "answer": "Lizosoma"
+  },
+  {
+    "question": "Immun tizimining qaysi hujayrasi hujayra ichidagi viruslarni yo‘q qiladi?",
+    "options": [
+      "B-limfotsit",
+      "T-sitotoksik limfotsit",
+      "Monosit",
+      "Neytrofil"
+    ],
+    "answer": "T-sitotoksik limfotsit"
+  },
+  {
+    "question": "Qaysi vitamin yetishmasligi gemofiliyaga olib keladi?",
+    "options": [
+      "A",
+      "K",
+      "D",
+      "C"
+    ],
+    "answer": "K"
+  },
+  {
+    "question": "Zoologiyada radial simmetriya qaysi guruh hayvonlariga xos?",
+    "options": [
+      "Annelidalar",
+      "Sefalopodlar",
+      "Nidariyalar (cnidaria)",
+      "Sudraluvchilar"
+    ],
+    "answer": "Nidariyalar (cnidaria)"
+  },
+  {
+    "question": "Odamda tuxum hujayra qayerda pishadi?",
+    "options": [
+      "Bachadon",
+      "Tuxumdon",
+      "Bachadon naychalari",
+      "Qin"
+    ],
+    "answer": "Tuxumdon"
+  },
+  {
+    "question": "Qaysi ekologik muammo issiqxona effektini keltirib chiqaradi?",
+    "options": [
+      "Atmosferada SO₂ ko‘payishi",
+      "CO₂ ko‘payishi",
+      "Ozon qatlamining yemirilishi",
+      "Chang-to‘zonlar"
+    ],
+    "answer": "CO₂ ko‘payishi"
+  },
+  {
+    "question": "Qaysi tuzilma hujayrani bo‘linish vaqtida xromosomalarning ajralishini ta’minlaydi?",
+    "options": [
+      "Sentriol",
+      "Nukleolus",
+      "Ribosoma",
+      "Golji apparati"
+    ],
+    "answer": "Sentriol"
+  },
+  {
+    "question": "Evolyutsion nazariyada “mikroevolyutsiya” nima?",
+    "options": [
+      "Katta masshtabli evolyutsiya jarayoni",
+      "Populyatsiya ichidagi o‘zgarishlar",
+      "Butun biosfera darajasida evolyutsiya",
+      "Turli qit’alardagi organizmlar kelib chiqishi"
+    ],
+    "answer": "Populyatsiya ichidagi o‘zgarishlar"
+  },
+  {
+    "question": "O‘simlik ildizida suvni so‘rishda asosiy zona qaysi?",
+    "options": [
+      "Meristema zonasi",
+      "Differensiallanish zonasi",
+      "So‘ruvchi tukchalar zonasi",
+      "O‘sish zonasi"
+    ],
+    "answer": "So‘ruvchi tukchalar zonasi"
+  },
+  {
+    "question": "Genetik rekombinatsiya asosan qaysi jarayonda sodir bo‘ladi?",
+    "options": [
+      "Mitoz",
+      "Meiosis (crossing-over)",
+      "Transkripsiya",
+      "Translatsiya"
+    ],
+    "answer": "Meiosis (crossing-over)"
+  },
+  {
+    "question": "Sutemizuvchilarda yurakning qaysi qismi eng qalin devorga ega?",
+    "options": [
+      "O‘ng qorincha",
+      "Chap qorincha",
+      "Chap bo‘lmacha",
+      "O‘ng bo‘lmacha"
+    ],
+    "answer": "Chap qorincha"
+  },
+  {
+    "question": "O‘simlik bargining qaysi qavati asosiy fotosintez joyi hisoblanadi?",
+    "options": [
+      "Epidermis",
+      "Palisada parenxima",
+      "G‘ovak parenxima",
+      "Kutikula"
+    ],
+    "answer": "Palisada parenxima"
+  },
+  {
+    "question": "Qonning ivishida Ca²⁺ ionlari qaysi bosqichda ishtirok etadi?",
+    "options": [
+      "Faqat boshlanishida",
+      "Faqat yakunida",
+      "Hamma bosqichlarda",
+      "Faqat trombotsitlar faoliyatida"
+    ],
+    "answer": "Hamma bosqichlarda"
+  },
+  {
+    "question": "Evolyutsiyada homoplaziya nimani bildiradi?",
+    "options": [
+      "Bir xil kelib chiqishdagi organlarning turlicha vazifasi",
+      "Mustaqil ravishda o‘xshash belgilar paydo bo‘lishi",
+      "Tasodifiy mutatsiyalar",
+      "Nasldan naslga belgining yo‘qolishi"
+    ],
+    "answer": "Mustaqil ravishda o‘xshash belgilar paydo bo‘lishi"
+  },
+  {
+    "question": "Inson qonida eng tez ko‘payadigan hujayralar qaysi?",
+    "options": [
+      "Eritrositlar",
+      "Trombositlar",
+      "Neutrofillar",
+      "Limfotsitlar"
+    ],
+    "answer": "Eritrositlar"
+  },
+  {
+    "question": "Qaysi o‘simlik oilasi dukkakdoshlar qatoriga kiradi?",
+    "options": [
+      "Solanaceae",
+      "Fabaceae",
+      "Brassicaceae",
+      "Poaceae"
+    ],
+    "answer": "Fabaceae"
+  },
+  {
+    "question": "DNK ipi “matritsa ipi” deb qaysi jarayonda ataladi?",
+    "options": [
+      "Replikatsiya",
+      "Transkripsiya",
+      "Translatsiya",
+      "Mutatsiya"
+    ],
+    "answer": "Transkripsiya"
+  },
+  {
+    "question": "Qaysi hayvonlarda tana segmentatsiyasi yaxshi ifodalangan?",
+    "options": [
+      "Annelidalar (halqali chuvalchanglar)",
+      "Molluskalar",
+      "Platyhelmintes",
+      "Protozoa"
+    ],
+    "answer": "Annelidalar (halqali chuvalchanglar)"
+  },
+  {
+    "question": "Odam qonining IV guruhida qanday antigenlar mavjud?",
+    "options": [
+      "A",
+      "B",
+      "A va B",
+      "Antigensiz"
+    ],
+    "answer": "A va B"
+  },
+  {
+    "question": "Odamda ko‘rish markazi qayerda joylashgan?",
+    "options": [
+      "Peshona qismi",
+      "Orqa miya",
+      "Ensa qismi (occipital lob)",
+      "Oraliq miya"
+    ],
+    "answer": "Ensa qismi (occipital lob)"
+  },
+  {
+    "question": "O‘simliklarda qaysi gormon meva pishishini tezlashtiradi?",
+    "options": [
+      "Auksin",
+      "Gibberellin",
+      "Sitokinin",
+      "Etilen"
+    ],
+    "answer": "Etilen"
+  },
+  {
+    "question": "Evolyutsiyada “geografik izolyatsiya” nimaga olib keladi?",
+    "options": [
+      "Turlar birlashishiga",
+      "Tur ichidagi gibridlanishga",
+      "Yangi turlar hosil bo‘lishiga",
+      "O‘zgarishlarning to‘xtashiga"
+    ],
+    "answer": "Yangi turlar hosil bo‘lishiga"
+  },
+  {
+    "question": "Qaysi genetik kasallik autosoma trisomiyasi bilan bog‘liq?",
+    "options": [
+      "Daun sindromi",
+      "Gemofiliya",
+      "Daltonizm",
+      "Turner sindromi"
+    ],
+    "answer": "Daun sindromi"
+  },
+  {
+    "question": "Qaysi to‘qima o‘simlikka mexanik tayanch beradi?",
+    "options": [
+      "Ksilema",
+      "Floema",
+      "Sklerenkima",
+      "Parenxima"
+    ],
+    "answer": "Sklerenkima"
+  }
+]
